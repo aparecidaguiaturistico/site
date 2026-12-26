@@ -5,16 +5,22 @@
       "nome": "Aparecida",
       "itens": [
         {
+          "texto": "Aparecida suspende licitação de R$ 9,9 milhões para o transporte público da Tarifa Zero - MEON",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVU1zRmZpX00yWnQxMTNYNGZXQXBiekFoWTZraW4yTVVuUGVvMEJ1S09WdHlCU1VzRXdSTV82OFM1SlROWHpHN1RzbHl5Y3BkRmhQNFhpSzJtN01UcGJYSG95MGpsa01LU0xlNTFBQV9KdHRYVjBrcjdNcmRTSTdhUFlSOGV5cjZBdFRtLVNtN0NhaFc2dzhHaWdzbWtFWVhjektpdy1oNzlPLVVLUmxhallpc0FFMm40MTF5ZjVLdEJDU3k1Mldoam9RTlFUTDhYd0pEUXZhRWpNTTczSVYybjhSTWFmdw?oc=5",
+          "data": "2026-12-26T13:48:00Z",
+          "fonte": "MEON"
+        },
+        {
+          "texto": "Natal em Aparecida: arcebispo dom Mário pede menos vaidade na missa - Metrovale Notícias",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDNjcDZ2dXFLM3pHQmtIMXNrWXd2YTM1Q0FUcFQ1ZHBUR3gwZk5ObWlTT0tUTlFYYy1DX296Y0NXMDc4dGhTVTlkRmZfTmhOWExfeFFzZHp3bnZYUHpvd2JiX2t6TzZBWnlSWE1tZjBjR2EzX0tWX2NEMkRHVm5hYjBZdXNKY3I4NzczcEVzbUE2NW9ocWZpUksyUFBNczh1MUNHMlo0d0pobUU?oc=5",
+          "data": "2026-12-26T11:21:17Z",
+          "fonte": "Metrovale Notícias"
+        },
+        {
           "texto": "Santuário de Aparecida divulga horários das missas da virada; Missa do Ano Novo começa às 20h do dia 31 - MEON",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd3VjcVpHS0VzaURqQ0hIcE9TT2x5RnVVc2xZM2Q1elRnOU8xWkdtZGd3dGtBR3BwZDNFRzYwWFZKTlJYVDlKZDRjTHNtUGMyZk1seTBqci1hZndFOVpmLTdLbW9nLThtVlBmX2o5U2h1TlhWdDFwVThFS3RlRmxiWVFqNzdFRGYwZWNHRWxhZHN5XzlSSlhnQ3hKVjBvQWFpY3BqR0g4V1E?oc=5",
           "data": "2026-12-26T09:04:55Z",
           "fonte": "MEON"
-        },
-        {
-          "texto": "Carvalho Pinto até Aparecida: projeto de R$ 4 bilhões avança e prevê início das obras - Guiacampos.com",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbl9IWFVONEIyUkx2R3ktMi1uUzZmaUw1cGFSUWE1dXZxY09CcEhmZk5pOElUN2VtMm9PVE9xbEVETkYxUXVQMWctSGZ5SXdQVlZEeG9reFdvUWxVV3p2U0pkWjloSTdlSmhEVm1nX01CMW50TVRKMkdjWmRKNC00X3lhV01pT2laZnJxM0lQdUpldlBmU252S1U0VThtVkxKQ0JCUzYwYjF0RnZMUEkwSQ?oc=5",
-          "data": "2026-12-26T09:03:33Z",
-          "fonte": "Guiacampos.com"
         },
         {
           "texto": "Santuário Nacional de Aparecida recebe milhares de fiéis para celebrar o nascimento de Jesus Cristo - G1",
@@ -87,12 +93,6 @@
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZjEzemJyckZMcnMyZmhQdUtuV0t6cDZCYVBkRFZMWGpVVnF6czQ2NWs1S0V4c2V0TUJwdzRHbTRaQTRudEhxamJ1WlVxVzVQTHo2WmJVaTFXWTVBQkJITnlEbWluVURwU2NiNjRSWXF5UHpQOUE0b3VYUVpSamxGemZRQ0RIQzdIYU5zUU8xa0xwaVVwSlZOSm90cy10b1prMVdCTVpQOVh1UG9OYjNPSXY2Xzc?oc=5",
           "data": "2026-12-24T12:02:56Z",
           "fonte": "Metrovale Notícias"
-        },
-        {
-          "texto": "Santuário de Aparecida terá 16 missas no Natal; confira horários - sampi.net.br",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOHU5cVN2X3NfakRhRGdUSzR1TE1DZGtYcHJacldoMFV3VnhJUUFWWXp3VEdMMU9VNHFJaWtOYTZYOUlzMHJIOU9UVmEtQzZQMy12T2FRdXo4TXVJR0xraVdJVENvY3JEMmIzVUQwOU4yc0l5RlpDV2pzVXIwaXJoMUwtSXhKVnJhcWkyQ2c3OHRpQmRrY0dnZ2ZicEVWZnlfc2VreldHUG9OQkd6SUJTZ1Q5d08wTEZkM2M1Yy1pV0dvQk9nR3FLQUZLUUVqOTZi?oc=5",
-          "data": "2026-12-24T11:31:08Z",
-          "fonte": "sampi.net.br"
         }
       ]
     },
@@ -101,76 +101,76 @@
       "nome": "Igreja",
       "itens": [
         {
-          "texto": "Em mensagem de Natal, papa Leão XIV pede que humanidade desperte diante da IA e das guerras - Tribuna do Sertão",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaGVvc3RtcXYwR0FGWWdRalFrRnVORm9kc2xvNUpjQmxtdjVzT1dleFZROUZicGJsN2xzSXhaSFlxLWMzem5EUGZRa3hKOUtjcy1ldzdua0g0aklEc051VURLdEZRcnczX1pMMFVwdHltTzVEVEE1cnRycjg1dld6WHB2S3VDRmhjSFltSUJ0ZWRtdlNSdTY0dVRQY0pzYVU5UlBnb1ZtcGZWWkd0ZHdKdlNrUkUtdnpQMURRbmlUZGt0WlZBbzdDdnF2UFhLbE50dWlVNjhqZ242UVJma2luaE0tZjA?oc=5",
-          "data": "2026-12-26T08:36:04Z",
-          "fonte": "Tribuna do Sertão"
+          "texto": "Papa destaca o testemunho dos mártires como luz de esperança e de conversão - Jornal O São Paulo",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZXRxaUNiMndMbkNzVzZsblo2RkphTFpRaURxeVcwQ1JYcjgxOTczcmxyaGp0QkdOY29Fb3VCNlplZnkyQ0FfUFdpazJMa0FFOXBVbm1YdEtlRExLcFpqYjJaM1V2SFZNcGdZNmFraFRoTUxjUUwwUGtaZXFjUXFHOUZFR3N6WlpIQjVPYjhUUmZ6ZnpQQ19TYXU5LVNTNkU0N0hoZ19yOWMza2VUdEFj?oc=5",
+          "data": "2026-12-26T17:20:41Z",
+          "fonte": "Jornal O São Paulo"
         },
         {
-          "texto": "Papa e rei Charles usam mensagens de Natal para pedir mais humanidade na era da tecnologia - diariodenoticias.com.br",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2VETkIzemhZMFdEb3FZYkVFekhSOHdJR3FoNVU4MUFPZXhHYjRNWEVzSTBycHl4NlQ1bU1qbjRUUTFmTEdZUkJrTUpXTWZHYWdJcUtuM3lQX3oxY0NmZzY2Zlg5OUNMMjFSTVdUMDRXRXNRZmxkUGhzQUtHQVFKZ0VlNEVJNjZoU08tOVNpS1ZUQ25hYW1uMXYzRXZDUlhKd2p4VEZQZmxtX1k?oc=5",
-          "data": "2026-12-26T04:20:42Z",
-          "fonte": "diariodenoticias.com.br"
+          "texto": "Papa Leão XIV alerta para riscos da inteligência artificial e faz apelo pela paz em mensagem de Natal - Alô Alô Bahia",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc3RfcEhucTlrVTlLRS1MeC0zTGt0UlRTclN1SEo0dG4zZUJmN3Nwc0FfYXVjZHJVZjZjVmlmMzVmclBiQnhGdG5zUDJ2SVJEMFFCZVRVX1hQZzdrdnZjRkdTRzN3czZzR0w3NnZrNmJZcUZuNVMxNUVIV1lwVWZWMmtQeDdTd0t5aFU1YjdOM3JaV01zS0xBdjh5X0NqRFNZc2hPSUhKY2dKS1ZDYjhWXzIyT0VRUWJ2Yk9ScFprZ0FmU0NYRlhZQVJBb0dCYm83UzVJemZVUHBvLVNiV0ZN?oc=5",
+          "data": "2026-12-26T16:59:26Z",
+          "fonte": "Alô Alô Bahia"
         },
         {
-          "texto": "Em mensagem de Natal, Papa Leão XIV fala dos desafios da IA e da importância da valorização do ser humano - G1",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQT0FZX0pIR19xTE84RWw1TEtWZWZGZlZya0huNm8xVE56ZXpnN09reURvQk5MTG1xTFd5SjBhZ053RGstaUZmVUNjOVBjdy0xakVWdGdmU1FQSk40TWpKUnBkVXJrMTAxY0tXQ2thUXFvcVk5QjVPQTZ2VnNaaDhZZm5NX2VhWFRNeGxpQy1tMHZtSWUwZ2dNdmJ5M1pkZWlTWmhSa0tSZW5ZT0pFR2NqdW5XekZTeC1CcmpRNzNhQ1JzRG41ZC1kNzhkZF84WHNQMHZmcldLLXQ1c053SEx0dmxDOXB4OHFLTUcwUm1CWjZKNk9j0gGDAkFVX3lxTE1zdEtaVTJ0RkpGOWNETmVJY2E1VmljeTRiVHEwYTRZWFRVLWF6WWxGNVp5T29qbnQ4MllBRjNReGJrQVg1OUVjSlpoOTUyWGtrdGpCdXN1M3k0VTdsNWRUZWlCXzloTWNkU19JSkFPYnJqZDI0VGxGRjFRRklmbmNtcktGOTltMHZBeXh6YnlsZ3p6NmdpWHdOZnFzZk9XMTFYMnVadG1iSkJTZG50cVBRTko3N2FJdWtqZkF3blZLa0dsUVRPY01wLUVTeFZJSGlWcGVNbmVWbXB3eUhIeVVuMzhTVlVWQk1PSm03dUZEODVVUEdMZzJyYmdaZ0o1RS05cTA?oc=5",
-          "data": "2026-12-26T04:16:22Z",
-          "fonte": "G1"
-        },
-        {
-          "texto": "Papa reza por Gaza, Ucrânia e Sudão na bênção de Natal - O POVO",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdW9qQkZERzNOT2dKNE4wN01DWlZvZVpnYTRvY0UzamlHS3R2SUZtMkRQaWFvaGtCSmhQaUJodGQ2LVE4R3lKaG9zbnVTRG5Cd1dyT3UteWMyTkI5aFlsRF9nckhsb050cXdETkVkRHJXZHdHemhiZVdKeThJanczNXhyVjZfQ3dabnRUanUtT1k5MTY5SWhUM25pVDBaQnEyRzc2MlJYT2VGVXlR?oc=5",
-          "data": "2026-12-26T04:15:00Z",
-          "fonte": "O POVO"
-        },
-        {
-          "texto": "Papa Leão XIV denuncia sofrimento de crianças em guerras e pede paz no Natal - PORTAL MATO GROSSO",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlVxZnlONjM1ZzIwWnhmOThtVkdqNkttZHBENHk0Ty1BTnh1bFRUb2JtcDBYMEY4QTR4MHloRXQ0NE8xX1NSdHpJUUZMZmJoMVFaLVpaQW9XbHNldTZvVnZELVJ5RW5HNXVQNXRkUG5Xd1RFQjN3ejUtR0FEMXVWSkZMemFpYXAzNkF4ZGktazVrUnFvd2IwY2tGT0xsR20wVVM1cDZKSlNwMnJzNlE?oc=5",
-          "data": "2026-12-26T03:40:47Z",
-          "fonte": "PORTAL MATO GROSSO"
-        },
-        {
-          "texto": "Papa Leão: Deus veio para estar com os homens como seu companheiro de caminho - Vatican News",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWRENFhPOU9oNHBHRlVYYUJZWjBTTjNxd04zYWFMdVFwYS1ocDRfMUtIUUlmaXpQd3FVQkV5QURjT2tCbVJzSk4xWHE3bE01R2dGOC1fY25tMTZWaHFQYW5jWmxIRHN5aVU1VnRmU2NzUk95WnM0X3c4OTE4UXRXaFV6UEhkYWpwWFBRR0lUVVhhZFRUT3dpYWlETnNMZTI5Vi1UT2psR01pcjdXamtlUWF0RUVGUQ?oc=5",
-          "data": "2026-12-26T01:56:00Z",
+          "texto": "Papa: as guerras desfiguram o rosto de Cristo - Vatican News",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMjZtNVVobks0N1Z3SVpmU2JqbVM4WFozTnJ3OHd0NHlidV9tYzRNVENDX3RIaXFNc2RNTk5rU0pCeTJXdWt3ZndZUzk1RmxBMXlfMENodm5STlh5alcyYjFKSm03dF9GVXJTTlVsMmttTkJSejNVTjA5bVA2ZURHUEgwc0I5NTdJS1JRaHRVWVhnVW82dXc?oc=5",
+          "data": "2026-12-26T15:31:47Z",
           "fonte": "Vatican News"
         },
         {
-          "texto": "Na mensagem de Natal, Papa Leão XIV fala dos desafios da IA e da importância da valorização do ser humano - G1",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaGdqZEUtaFlhcjRtSEhWMmdTR3BlWEVCNGx3ajY1VjZEZTBvYzlMVG84VHZpWS0zbk0wcXRoWjI5TEUwM3I0aUlDeFU1Y3hfcHJ3ek00eHZOempSQnpnRmNBd21YQU96OXNzN05sSE5hMnI2QktZd09PcGJBUXY5MkZnaEJrMFU4YW02UFFwbm9jV1k1RzBlMWNHNXJ5Z3JvWDE0X0IyMmI1RWN2M0NGXzZjMFZRQlpCXzVlOGZ5NS00YVlFaDdHVFBBMkowYzc1WFp1OTFUT2tMNXp3YThuNjhZYVhrcEJuQXRFLXgyNElmZUl5dmVOZVFn0gGIAkFVX3lxTE84aXVDbFZ6eUpIM2hVakcyRmNHVnVrVGtpYzA5VE1JSzRhckNncTVval9jUml1dGtpRlNqNWpqaUxwUHZYdWY4Ni0tNWxjdXZ6WVBqWG1uSzBiZmtXeTJ6TW81cERpQ3FuQ29UUVRYN3R4ZEUtVi1tcldjX0JqNHEzQlRuc1U1MUloZ1VuUTVKcTlhOEE4Z3dPYnNuSEFfR3duUWZyODRYalZMVkxtNVJ2QWJJNXV1V0xIMHFUai0tcjdXV1pIVWctZGJPbkN6RjN1c2V2V0dSZE90STJ1cW9HdTZBcm50VjcxYlRFdFo5SzY5aEZHYW9QVHNNdzdpdHNxZDdzeVpXMA?oc=5",
-          "data": "2026-12-26T01:48:14Z",
-          "fonte": "G1"
+          "texto": "Papa critica hipocrisia de quem 'pede a paz, mas quer a guerra' - Jornal do Brasil",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSDBpYnpHdV96Y0tmclQxZHpFdEJuREhRbEQ4U0Y5c1pld3NvZnNVaXdZVmxyWHpkVDRtSkhYU3IybGptNEp0OHRxSjdleDZFQkJURHMyenBGUTgtM0R5V2pvMEVBS3YwRjFpbm9NZTRHYjZEWjQtSXBtbGhnWnVuV3g0cmVIZ1NHSFN5VjdlYUotaHl3ZnBCLXJMb3dnXzUtdU1aMXo5d2pmU3NoTmfSAbMBQVVfeXFMTmhVdkhXUzVMdU02TDlXb0xjcmNURzd1eGtNTjlPdmdFbkVuenlUTFJGNlJJWGFCVFRRZTV3T0Y2bDFwMTUyZlphSWNaMDdSNWhHNm9TdHZTdFU5LWZZQWJoY0dqWDlER0pVRWJMUU8xRFJRcTZXWHBlbkRUdjRRblNpZlFlSUNoa1N6ckExUHFvWVJ3YjRiWTIyT2xDMkhTZ0gxNDdKdFg2U29jQzM1elAza28?oc=5",
+          "data": "2026-12-26T15:17:00Z",
+          "fonte": "Jornal do Brasil"
         },
         {
-          "texto": "Papa Leão XIV manda mensagem de Natal em português aos fiéis e pede paz ao mundo - Portal AquiVale",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnI1cE1kVVAzUTRvTXF4cU00bC1iNjRQd2pVZWR4SEctRFlnRnFkSmNfNlgxZUt3bEZYaGtLOGlYY0FfWXFSZ2Vmd0NaQXRMYzNzalRjSW9zckl1amVrNGFxQ2xBSE41ZS05UkZrdmFBa1lqZjRJZTB0aDItVlJwR0V1eWtEWHpQdldvTHZCTVptYnBnTGxvaVNSeUEwdVA3RWpCRU93d2dYWkNPclRN?oc=5",
-          "data": "2026-12-26T01:04:20Z",
-          "fonte": "Portal AquiVale"
+          "texto": "Papa denuncia contradições de um mundo que pede paz, mas alimenta a guerra - Diário de Notícias",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWnhvYUdOcy05ZXVoT1luT0lmUjhFbXozMkV5bkhaZEkzX1IwVEh3Q2VwZFRBVWM5NlRsalQxWVJsN3hOMzRvVDllbkJnNktoU2FuN2RSdFJadmFCMlZHUXlHdHNVQ19POGpSX1pOM0xRUEtfMHJ1RU10ekJWVnlHc19jbVVoWUQ4QjFUWHF3cW5ZRWhScElFN01FZlpiZDh3aTFlNHd3?oc=5",
+          "data": "2026-12-26T15:15:01Z",
+          "fonte": "Diário de Notícias"
         },
         {
-          "texto": "Papa Leão XIV apela para mundo “despertar” para perigos da IA em sermão de Natal - Revista Fórum",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmVmLVRvcFJGZmRQZHBIejc5TXFZMHVGVl9qNkRvdjVQc09NWDc0Q2pJZUV5a0UyelJ4WlRMSjJBQkdhTnhCcER5Wm9lSDc2Qm5oN0tKZVhCUFpNMTB1TTFPR1l6enlOMjlCc2c2M25mN2V1WXRidndzNmVVM2xZTnRuWThlMFRRbDJRaFhRN2c3eXR2Y2lVdTlzMThpQjFWcmNtS1VKS0w4cGZxSHp0OHpnSGg?oc=5",
-          "data": "2026-12-26T00:52:31Z",
-          "fonte": "Revista Fórum"
+          "texto": "O apelo de Leão XIV no Natal: retomar a consciência do que significa ser humano - Vatican News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGpObFUtY3Fubm9EVDVwTnZBdFNqbUkyeDUtOWxBQk5qSHJqSmtVOUpOS05MdHpYbEhLblJJUnFvTW5fNWNmUXRpZTRqX0pqeXVwWHplSXFyajVvajNZcDVQaHRoSnlIM1lUdUhmc052MWZmNlFvRlZQTGNrRjdDbjZlbUhPRFpld0JXRVBGYU1zM1RoeTFYdnd5TjREVDFL?oc=5",
+          "data": "2026-12-26T15:11:45Z",
+          "fonte": "Vatican News"
         },
         {
-          "texto": "Papa Leão XIV alerta sobre inteligência artificial e critica a busca pelo lucro no Natal - A Crítica de Campo Grande",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMTIwMVctamJqNGExTnhONG5SRUd0bDRra3VZVGs0UGQ3S1BaR1VjZ3NYTUhBcnBhNW4yWnoybkRqdzZnTTZkTFdFTndjMW9ER01tNjBpTGxPNVRGdzd3XzZHRm85V0tEWlhRS0xYT3lHTE1hTTVGaVJOOFFCb3A1dml4STI5dw?oc=5",
-          "data": "2026-12-26T00:30:00Z",
-          "fonte": "A Crítica de Campo Grande"
+          "texto": "Papa Leão XIV faz apelo por paz em meio às guerras na Ucrânia durante mensagem de Natal - Portal Salvador FM",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdnZCbnRvcGV2X1Rkc3doX1VMZVh1VGpwYUJkbzZZNDV3SkdEaXhscVNXY09Qcnp2aEtYX29fYmdrSVhrTmtwUmNzYXBKRHR5d2JVMHpHYnlDQ0luYXZGcG1Ka1lyMWx2aDdoUzFuZmNhWThBWG5TM3NaWHd2RG1CbGtSZjBrSE5waHhKenFtcVFFVmRWaTVSZi1VeDd4dnlvcXlVNU1YRGRxTmdrNWRtX2NyamY4bG9oc0lDRkw3dDVUT0ZEMWpUY2hR?oc=5",
+          "data": "2026-12-26T15:00:00Z",
+          "fonte": "Portal Salvador FM"
         },
         {
-          "texto": "Papa Leão XIV pede fim da 'escuridão' em Gaza, Sudão e Ucrânia - TV Sim Brasil",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlpKZW50RGthZUMtYXZySFJKNzVBNHVhaDVMamlPSmtlM0FwZHh6cllLUTdwcFJWWlNUbnRFRG1MVWNvWXJjalVkZGJfU0VnYmQtSUxLUmRobko2MFk3M3BHYmg4ZFNya2d2OXJ2bVo2ajhGMVRUX3JtSXFRRmFDczNWQ3RpRVpjUUhpNDZldGNRaUxYUjJ2Y01fZnFmOXpBOXJJNWgwQ0g0VEVMZk5UX3VWcw?oc=5",
-          "data": "2026-12-25T22:41:53Z",
-          "fonte": "TV Sim Brasil"
+          "texto": "Papa condena discurso de paz acompanhado de ações de guerra - Jornal Correio do Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZlNJNmhHM0NZajdWblJLbjBXeDNDSWVRMkFYVWRqM3B1bDAxQm1tVk05NXd2MURVNHNKMTU2S0FsdWdzM0k3YWFrWldRR3JUeVVmeWh3WDFUV2dBWS1id2hGWm8xdTNsMm9fXzAyNlN0Z0ZSQXRBWlJQSW04Z3gwX0d6T3RaNl9sVVR3?oc=5",
+          "data": "2026-12-26T14:58:18Z",
+          "fonte": "Jornal Correio do Brasil"
         },
         {
-          "texto": "“Ninguém está esquecido por Deus”, diz presidente da CNBB em mensagem de Natal - JD1 Notícias",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX3o3STQwQnZJN1h0ZkJmS04yVl9TcGJRVy1Hb21uNF8tX3dlQ21MNWk3NklDY013YTdqcDl6NzBUU0JKcnpqdGZhdHJGVEFUVUlXdGY2T1VJaU1zM0haa2MySHV5VVByZWMwbnZMTzNHV1NmUkNlT0MyWnkyamRxeDFydDlxOEZwaElJOWdUODhxQWJ4ZVQ4MWZkZVNQX2dtUXB5SkEtSW5VOWlsUnI2RkVzelRrUUEzSlZPZGNpY1FJWVE?oc=5",
-          "data": "2026-12-25T22:15:00Z",
-          "fonte": "JD1 Notícias"
+          "texto": "Papa Leão XIV unifica a Pontifícia Academia das Ciências e a das Ciências Sociais - radiocatedraljf.com.br",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZnN6aHFNMmF6azBDTVYwTXlKLVlmcHBoTVltNjgzc1lHNUgyQUdtNDc1a3o2ai1NWWdvbkVuXzlEUnF5d2oxbWdFMGg2YjBBbjFLT3J6TFBCZm9YWnk4UGs1Ulh0QVBsMWQzZlZrcGRHcEhlZXJSdzZBRU1uMlF0aTBTa1hzQWh1SDAxcHUtMFB1Mm51NEl4UGpzeEVqTmhQdVJrbHVlRmU0M0dTZmpZeHN4RXFYNTBmSlN6U2FkQXFaOXVVcjdsNC1DZ3NZSVFTUm42YThhUHc?oc=5",
+          "data": "2026-12-26T14:35:34Z",
+          "fonte": "radiocatedraljf.com.br"
+        },
+        {
+          "texto": "Joaquín Papa poderá conquistar seu primeiro título pelo Flamengo antes mesmo de estrear no Maracanã. O treinador uruguaio terá seu primeiro grande desafio no comando do Rubro-Negro no dia 24 de janeiro, quando enfrentará o Palmeiras pela decisão - Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pNVoxZHBiVE5ZR3J4NEVIbmJlbGtjeWhkNktLMzlHVHI5bnN6Z3JiTzFpbDNCR0l6Qi15NTlaclhwZEdhTkZDV0RCcEUtNVZLR1E?oc=5",
+          "data": "2026-12-26T14:15:03Z",
+          "fonte": "Instagram"
+        },
+        {
+          "texto": "Papa Leão XIV sobre violência: \"Guerras desfiguram o rosto de Cristo\" - MidiaNews",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BdlJBYXpTU0diLXdyZmlhbGdBOVAtN3NPYjBzYllQOWhScmRmYno4MENNNFRSY25Eb0VYQUI4RHZlQmtIcHMwWFQydEljWEp4UzZYRmJnWWRxdXMwZ214SG15QUtIakRxanc?oc=5",
+          "data": "2026-12-26T14:06:00Z",
+          "fonte": "MidiaNews"
+        },
+        {
+          "texto": "Mensagem do Papa Leão XIV para o Dia Mundial da Paz: que a política desarme a tecnologia para servir à paz - Arquidiocese de Curitiba",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wLXQ5aDZjRXJCbGlvWXNxRTBoWVdNRl84UG1GU0hpYmdVSE45bU1ZLXJWa2N0Q0lPck5xcC01bzJZNmdoZUhsdFdqYzR3TDZzOFJJYktUUk5OT1k?oc=5",
+          "data": "2026-12-26T13:49:50Z",
+          "fonte": "Arquidiocese de Curitiba"
         }
       ]
     },
@@ -245,10 +245,10 @@
           "fonte": "GP1"
         },
         {
-          "texto": "Incêndio atinge casa no centro de Guaratinguetá - CBN São José dos Campos e Vale",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdldWb205X2U2QndnM0ZJMENRUUI3d3VSeU4wTVVFcVhBbW5FVGpmZXFPemdLN3lUd05lRzYxR0gzeUttQjRGc1JYRWItTm1EdVA2RGttU3pOWEx6WHJkbFdlWERUTko3NzVYajM1Zk05X3hPQkJtUk0wd3AxNkN3WQ?oc=5",
-          "data": "2026-12-25T11:53:53Z",
-          "fonte": "CBN São José dos Campos e Vale"
+          "texto": "INMET emite alerta de onda de calor para o Vale do Paraíba e Litoral Norte até segunda-feira (28) - AgoraVale",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPb1Nld0R3WmRHT29PYWo2aFg0NDF1VXVJWXgtWjNkRGMzUXBZbzRjR1ZZUmVham1SYVZxZ0k2RnExajdBNGhSRkZ4MnFRa3MyeHdlYWEtN3RZZlNyVy03c3lGa3gyeFIzSExvMlQ3QXBBWTZXaWZiYTVUT1NwNzlWVGdaSHBkdHpuTDlmUm5oNlNXU2tCOGNOSG5ESmJwbGFiYU5GaWNSQTJBS3NVVXdyajV4WHVQU2ZjWFF2MFR4NkJLcFE0YUtiUFVrVTB2Um4zSUM4R2RhLVhMeG5ucVBwWA?oc=5",
+          "data": "2026-12-25T12:21:59Z",
+          "fonte": "AgoraVale"
         }
       ]
     },
@@ -257,76 +257,76 @@
       "nome": "Brasil",
       "itens": [
         {
-          "texto": "Tiago Mali: Quais ministros tiveram mais e menos espaço na agenda de Lula no 3º mandato - UOL Notícias",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ1JsbWxJNTRvQmt5bXNnZUczTjQtWVBFVmhfdDNlbGlXM3RTOEVuSWJYZXl1WXJqajJXUGVMMU5DdjZFSWJQcXdzVHRNTDAxdnJlR01IanY1VTNrdDYwemJYbFRuUEhVTGE0c1d4dWVHRm5Hd0tGems2Ujl5VUliR25GT19RbExBaFMxdFFvOE8xSVEyRXlLR2FCYjV2NjI1S1V0TGRXTFFjVDQ1VjdxVm5ZR3dfU01fMzF2SFN2SW9SS0M0bURCbjJFSEJyZy1TTnc?oc=5",
-          "data": "2026-12-26T08:33:05Z",
-          "fonte": "UOL Notícias"
+          "texto": "Flamengo chega a acordo com o River Plate para renovar empréstimo de Juan Sayago - ge",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYmF6Mkt4bDF5SUxXcnBiWldfNjlxekNwbFFYZ3pZUG9HME9paG1jOVFFdVNXUW53N2h6ODhVSUxPa0M4ZERJRlRobDVqTm9CRzRlOGVVdFBhbDBzUDB1ZG1BeUVySkNKZDJVRV9ISjFKdnh2QjFJTkVJRmtSaEtXeW1fYTBISFVpSEEwby1GWHUybmRNREFxc3phcWl4aHlXSzQ2bEM1SzhaVk1PMGtJRFhaN2g0VzduRTRxRi1XTFJMaGRIRzdndEpFZV96eC1vVmNYckdBTmNxczZHQkROQ3dzMNIB8gFBVV95cUxQWjU1TVk2di1KODMzQmxPNWxORlZzVmdScjJteTZjdmlmdjZQZXdPWXlVRlRkY05ZenVtQ2dzbl93VTQzU0wyVmY3WWU3NWNZOV9TUVlLNUZHZTVnSjNubkxSWW9LZGZBdUI3aTNRWEF5dWdrMVVLYjVERXZMbGhHT3c1Tm5XV0NVaHFXcHJ5M2FzMEZfd1BkanRsc1h2b21aUXBfZDBRT240eVIwdnIyZkEtZGRBazNuaGs3Tk1zWHlnYzNEaG1WcmVQVEc1dGJhd2hndU1rN0JjSzkyMkV0WXVQVUI2dmtXTDJoMkYzWmItQQ?oc=5",
+          "data": "2026-12-26T16:20:00Z",
+          "fonte": "ge"
         },
         {
-          "texto": "São Paulo encerra 2026 em crise financeira, mas sob perspectiva de nova era - UOL",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTzlpS3lSMW0ybDJhRk1sY1ZVWWRXV1JiT1ljQzY5enlxbFJlUXFXUHR2enhfUGg0UGFKTjcwWlJBWE1fbzVIU1Zyc0xVblZUdy15bGl2VThqUXlXUDNKOVMwc2ZfZi1ldGNkMWxJWU45RzhqdWhfR21Bdi04YzNMcGZybUNSS3l4YVhtSkg3Y3dMaU5XOWdLSjNndWlTbUhXZzJoSjdDTVkzblFFSDNudHoyZEZsVDhxVzZNNUd0VGh1d3ZUNG1jV1pGQm1OY1VOYkVURWxqYzVXYjV2OWc?oc=5",
-          "data": "2026-12-26T08:30:00Z",
-          "fonte": "UOL"
+          "texto": "Rei da América 2026: Gómez e Flaco, do Palmeiras, concorrem com Messi e Paredes - ge",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSlFGV29JOVZBZFpWVV93aFlFSlRJcHpIeXM4R2JOUnBCUkhqNEZDaHlTWGZjU182VEVHUjYxb01vem5pRVFOdGJWZGh6VUk5QndHbXRHQlNlaV9wUGlTU1FxamI4eVZ2bEJ6SlhBUDZ2T0pNbHYyM09GTm5GVU44am45UndZRnN6UlRBS2V5LVFONWRiTkZuZmVybVI1WFFrcHoyVS1uRzI1aVRWNU9fN1VWWmhlY0hfcUJEV2hSMGp4bUhFZlZHbFl0dFEzbWlDT1k1MUJfbERCUDdYTjZj0gHuAUFVX3lxTFA0NXRZb3U0YjJmYkM5R0RQLURwVFNTS3JQRWpYVWF1QkoxU3d3QXA3QjZITk04b1p2OWUyZnJOZnZMWmNWb1JOelo5OHdySE5MeGJLMUs0RnhJcm9qOFRtV0ZSbmZoeFg1SVlXS19tSTZQa3FiWUV4T0Y3dWYzT2lmb01RNEZ5WjRNRjNlOVRKNXpGdEx6XzN1c0tyRFR4N29WTjR3T2F2S2xvYkdLNzBKOE43bDRRSkk0Yi10b0N1SW5vUmtrOWdtb2F4blBFWEViZ2VTRlYtV1NIdzZkY0ZZXzd3bEFHdlE0LVFyc0E?oc=5",
+          "data": "2026-12-26T16:18:28Z",
+          "fonte": "ge"
         },
         {
-          "texto": "Como o calor extremo afeta a saúde dos trabalhadores e a economia - G1",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUkpUXzZLazEtV2dTckllUGZoMnR0T214TTFBMWVYTm5MRzhORUZGa3pYWkxVUEg4TWh1dEdFQXhpTDNaSFBOd09zckdkbTlHVGx3dVp1S0hSelZZS2FIa3RNOEx3RFdpZTgyb2FRSG16VDdEUHZuNmRaeWhxYjFZemxnVVFTNUVmRDZ5c2NwYmRnaXJDdGlndHl2R3VqaDlfTWFsa3RLUXFPQjRBdEFNZVFFMS1nWF8zUVRvMmRqSWVNdFRIbXFzbkZna9IB2gFBVV95cUxOdWlfbmZrRGVFOEREYjVBcFBNTTFFa2lKMHU1Nkh6VGx1VWZqa1RwMldFcEdHbTl3b0RwbXBHNjBNVXpQVEtmOWhuVVBlWVBBZkdMa05OcFB0VjFnQ0JsNllNekFaWFF1ckFBalNta2pMZVBCR0VJWk8zZFR2YTdNYlg2NW5CRktxNURTaUk0cnJhbC13M1A1SFRYc3JtLVBpdno4ZTd3TF9Wc2N6MjFpRjZxT3dWSllMYWRZbVZfbjlMQ0p0anF2VzhoVE5BVVJCNHZzWmx0amxIZw?oc=5",
-          "data": "2026-12-26T07:00:01Z",
+          "texto": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato - G1",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQTJuV25uOXZUZVVYYmhvV3hYSmZTX1ZrV29leU4yTlJINDdFOTR5d3lHbTFETzBMQUpqbXV5OHc4WV9YdkxxWDM5dlMtSDlWcU40ZWc0Mzkzd0RjekZBV2pjSGE0UEpDTWNQRWZjV1ExWmNjaHBWZWoxaHZ6M0M2dTZCTm9HRS1pRjJJMWhXT05CcjFQbTRTMXpFdUwwZTZvam52ZjR6M0dnUko4RG5kVXFFbE1INmtDMVFsTVQyR2MzZ3dQYW5ia9IB1wFBVV95cUxQT1R5VnVRLTJ0R0hueXlGbVRnZHNNSU1XM2hoWDBoc2F5ZVdibklZUEZtc0s2Y3Faa3A1RllYZWM0Vjgzc3M2RktiekFBMDEzMWs4Z3Q2Rk5OLVNTcWYxbTltS2N4dnZmcUhGRkotc2pINXVMc3VMeTRoTmhQTmhwekNYVjcxSXBiVU9zUHhsdzNwTjlXcVNkQm84SkkzWVZQb3pWaVJueGVnZjl1anBBeERCYVJzaklPSGdWN0Z1QW5yVDduYmg3Q1FYQWFEZXVKNnE3M29LZw?oc=5",
+          "data": "2026-12-26T15:50:31Z",
           "fonte": "G1"
         },
         {
-          "texto": "Endereço novo e muito luxo: conheça as mansões dos famosos que se mudaram em 2026 - O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN0tSblkxZUZYUU5Wak5NUUx2cVZqam9uM3VTUU5qakRTUkpVSTUwam9MTDY0Wlh0dGRwYXB4NVRCd0ZSMHFvMHdsSGZlTGJoYXgwWElmQlNUV3h6bXFBLVo2QXFnUnZFNXVCUzNneDA5aW8zcktXT0JaRHhXZS05d3lYQWZ3UGZ0WVpPaFJzWTR3OVZOYnNkZVE3TE1CbnFNTzV3Z014ZFllbEl4TTl6QWZFOVNSTktMRHFMSDNyR0dTQWlKOGlPMFVIR212RUZJaHp4TdIB4wFBVV95cUxOQlRqWWpzMVNHVVhZaG14N3pOTUtSZGFMRjlTMThlUEFZMUZUb0ZEaldNbnl4am53Q3NlNUFTVGlqallkUGNlWXFlZzJlbndSZ1dFYU5QOGFKaEVuTTJBT25VYU4ydFV2U1JERWRMTlpqRnhwUFo3RV92RGlwWVBvWWZSM0JnRXRvamdnVlBYVHMzNTRudVpfb1ZRX1ZPSm9HSkxuWmRSeHF3eVRDVTdpRDVBY0ZtXzRsZ2xyUXpPeHNLc2ZveURSOHF4VlZzSktnWXB6UE1iMDBKMWNCVmxMU1hfdw?oc=5",
-          "data": "2026-12-26T07:00:01Z",
-          "fonte": "O GLOBO"
-        },
-        {
-          "texto": "Onda de calor que atinge 15 estados e o DF deve persistir até o começo de 2027, diz meteorologista - G1",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1oxbGhuME5LR2xfLXFvT1VDeHhicUlJby1oOHRKZFQ1MkU0MHBDb3F4aDRkdmI1bkdhbTlHMXFwcTQ5MTRZN3cyeElacVlhei10cnlEUVk5S1lyYUplOWJ0QWNLenIwdG13d3dVQWZ1ajZYZ1ZDSWVRb0tmaXcxSzRMVno0ZEY1ZnFLRXRXeG5LZHZ6S3FTWnFDZHJiNXRpT2hLZWtCWkVid0lRZllyXzhGLVZ3MjM2bm4wODI5ZkU3SVFJdG9v0gHWAUFVX3lxTE9kdmgtOGtMZDJtQjdxRkJNMHlIejRFa3c3VEg5bktmUi1uWVJjcUpoRVJsZk5wVVl6cDZadlgxYVhoRTNtNWxubnpWZjVwNTBRTEtWT0RWcURyczlmMkE4amJzM1ZwaUlnaDN6SFFwQXctQzVNU25XdTd3al9fcUg3bTBmcU5XY0ZBOXdqV05JaVhuRFA5Z09oYVF5RHkza2hzak1TNjBpWVA4ZUFTdEhHZlByeWNlRHhYRlNqZ3FXV3Izc3N5VGpvbWxlV2xSelN6bVhJU1E?oc=5",
-          "data": "2026-12-26T03:00:01Z",
-          "fonte": "G1"
-        },
-        {
-          "texto": "Papa Leão: Deus veio para estar com os homens como seu companheiro de caminho - Vatican News",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWRENFhPOU9oNHBHRlVYYUJZWjBTTjNxd04zYWFMdVFwYS1ocDRfMUtIUUlmaXpQd3FVQkV5QURjT2tCbVJzSk4xWHE3bE01R2dGOC1fY25tMTZWaHFQYW5jWmxIRHN5aVU1VnRmU2NzUk95WnM0X3c4OTE4UXRXaFV6UEhkYWpwWFBRR0lUVVhhZFRUT3dpYWlETnNMZTI5Vi1UT2psR01pcjdXamtlUWF0RUVGUQ?oc=5",
-          "data": "2026-12-26T01:56:00Z",
+          "texto": "O apelo de Leão XIV no Natal: retomar a consciência do que significa ser humano - Vatican News",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGpObFUtY3Fubm9EVDVwTnZBdFNqbUkyeDUtOWxBQk5qSHJqSmtVOUpOS05MdHpYbEhLblJJUnFvTW5fNWNmUXRpZTRqX0pqeXVwWHplSXFyajVvajNZcDVQaHRoSnlIM1lUdUhmc052MWZmNlFvRlZQTGNrRjdDbjZlbUhPRFpld0JXRVBGYU1zM1RoeTFYdnd5TjREVDFL?oc=5",
+          "data": "2026-12-26T15:11:45Z",
           "fonte": "Vatican News"
         },
         {
-          "texto": "Navio de guerra dos EUA é flagrado próximo à costa de Cuba em meio à escalada de tensões - Jovem Pan",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQUZ3dENFd1Q0aWlmSnJRck5DWlVzUVo2elZtMFlrSldwTkhhQ0FIYkZUa1ZYcklHZTlUVk5KR19mLVQ2NlBkeENiSkZzYzJiRlRCZXVyYkxMQ3hxdXNNTXN1dVpPZEJRanZMS1BSS1pJM0hzbVZlMnExMks1TUVqT1RQMDQ3ZEdaSGhERS0zay1HRXZ4U2F1VEZDVFRyRmNIeWUxRlpQZVQyRGtqQWVJdjVUWVhRTEJuUjBj?oc=5",
-          "data": "2026-12-26T01:40:20Z",
-          "fonte": "Jovem Pan"
-        },
-        {
-          "texto": "Bills frustram Natal dos Broncos e vencem duelo direto pela liderança da AFC - ge",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeWhTRUFURk8yZ3UyNEszbklOOUxCRko2WGxTcDUzUExkbEltTF9ZYmVTaldmb1g1YzRmTmZreGRzLTBmck90aElSQzFPbEFNWUZ4Uk1QZ0IzQXU1VWFqeUhTQ1hfTnM0eGtDRTFzaEVBclcyZW4xMms2MW43U3cyNGVhdDFXYm9kMXg4N0lmbE9KY1hRc293VGJCeTB3RnZNZ2RaZXNGNWJ2dFRFZmFRdzdMSUtHdjVtUlpnREdJREUxYUtNZEdqWHpiSU9UR290dmc0ekdkOHpuajFX0gHrAUFVX3lxTFBxUm9teThwa2tKREh3NmI0RkhhVWNQYlljY0V5ZWtVVDRrR0doUGN2TTV0Y043aE52ekNVMkozSjV4NHp3ODVGREVkS3EtSUNvOWhtVkNtR3VnYVI5bXBwTjdLNjhNUy0zdml2MHp5Z2RCaFBXRXdLQS1nZ3UzeGdyZmNjaDRoQmtnQXQ5LWoyMmY2aEx4Q1pFVVFLRVlfUlZIR19GU05BNmdscTM4d1gza0g0SDlCSk9oeEVQaEJZTHZKMVpVZHhQeVg5ZGh3b2NIRjhLN2pYMXVwOVBnQVpqY2tWTjU1QWhBUlk?oc=5",
-          "data": "2026-12-26T01:24:39Z",
-          "fonte": "ge"
-        },
-        {
-          "texto": "LeBron James comanda vitória dos Sixers no reencontro com os Lakers em Los Angeles - ge",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb0NFdl9TV2RIYmdoVVV4d2lPVWxJTWREa2xKdXN2aVpTM0xkUnNaZzEzdjl4bjVNWlotZ0VzSXdRT3BCaTB6OG5tMkdHbWQ0Sm9aRWh2dG8zMTVfTjRveUoxMlJEbDZkaFZHb2Q3UTJOMFgwNm5hMmdkMWgwVmFVMmpPZmFaMWtseDlZdGNUZEZEcjdxQnphMkxyQlpDbHhHRFZ3QzM2d2RkMHd4VmtTRUJKNTctWTBhMlhyaVZGXy1KcHU0WlB2Ukl1eUd5aVlwNXFWeUh1YzHSAecBQVVfeXFMT0pMN1pWeTZUUTh3Qk1rb0YxVE9zQUVhWHltalNnMnEyYnVzNzZvakxoU3JRYk1zWWhLeGJPMkU4bnQwSjhrVEpId1dQWDFDdVhVSGNjMS1hUGFiQnJpeDVpRmd3VWNNUTlONTdMRnRyd2laeUR3TGIzVWR1OFpWeGdmVko3N0I3X1BENmkyc2xndFdPN0VVNkdhTndpRlpSd2VUaVdIdnkxNElreWNWMWx4d0ZkdjBHXzd4di1XOUJzMzlOazl6eFVic3ptQnBMaG53a1ZnWDk1a1NIWG1mVGoxR1liaEpn?oc=5",
-          "data": "2026-12-26T01:16:26Z",
-          "fonte": "ge"
-        },
-        {
-          "texto": "Vini Jr. chega a Japaratinga durante o feriado de Natal - Tribuna do Sertão",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUi1BaUNjVHl6Y0h2ZXJnS0NkUHJXWVhwYTFKWk9pS2tONmNfMjJwWWFRV3pFZU9zZHdGU1hRcDVsemcxM3FBdFpQWnh4YjVWWXpPMWx5MEhGNllzYzAwWEpBRE1EdWRzNjMzOTJnckZIQWFPSlRuS2UyU05XdkJMMUZKZTRiVTd2YU1NNE9pNmVrRjdjN1lKNUVXbkxuLTlBYVpCMHFOalJ2RkhHSnd0QU4wNVZEODZ4?oc=5",
-          "data": "2026-12-26T01:11:00Z",
-          "fonte": "Tribuna do Sertão"
-        },
-        {
-          "texto": "Incêndio em casa de repouso deixa 14 mortos em Porto Belo, Santa Catarina - CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUEZCLVVmMmFnRUg1SGNxNVFqdHZnVU1COXdJUTVjbVA2WjlrZnE5Z21EOUxKUHVMX0haaExYYTYxaTU0eFROVGdNeDkxLTg4eFdKR2xGQzlGNlRydWFkQ0pUc09qTVpBQWlqOHhZcGZWeC1qNElFTlM0cF9zby1TWXVJdUlIeE1OWlZWckZ5TlVxeW5JcFZYVG9qVkxnS1cxdFREWFdKUzZtbW9aX05oQ1JwLTZlUQ?oc=5",
-          "data": "2026-12-26T00:43:09Z",
+          "texto": "Lula diz ter quase todos os ministros escolhidos, mas guardará parte dos anúncios para o Ano Novo - CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNjlTODR5bEd3RGpOeDk2VjdEdFowVkoxTHUxM3V6c1MzelpiYVJoeEtkSzRUdzYxT054aVBfQXU5MUExTmtGVzFucUE4S2R4UmYzUDdvZDFYSTdwNmtWaTBKRWRHSVViVUx1TnVIWVgyQzJDZGs5dFNjV243enppS2hVZkZ5bkpUeHJoNDQxblcxUWg3OGR1OFF3MHBwQno4MFJWUnZmS2tmY0dtY1NrOXZlazczcWVUR3BmcE5MVm9wTHBNRTJVc1c2M1dLdTVj?oc=5",
+          "data": "2026-12-26T14:59:22Z",
           "fonte": "CNN Brasil"
         },
         {
-          "texto": "Chega ao fim a trégua de Natal entre Ucrânia e Rússia - G1",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVTdZYXNqTXNnTG9CdDVlbEVGUU01c2tOX3pnSGxfOUZYZEJjZTZtX3E2NnZmUUE3dkxmX0RTVVRiR29xbmZvYl9KRGY3WWY3bmttLU9hZVBhLUFBRDRJTHVRSzRkRjhHZEk5aWlkcVd5czJLX3c3X2V3X0xLd1hyem8wQ2l3QTdrNTZSbUhRVjFTQzhYQndYSUgxanhvZ1FhanhvQklXWFfSAbcBQVVfeXFMT1lHQkk2MVJtQ2ZjZzJkVXVQTUhMeVdTdTd4NUtDTXBNZUV0SzdOT21zbkYtY1FzQWlRRHNsaXhfdmxtQWlNaVlVbnp1RDUxamV3amV1SmlBblRSUkQ2MlVkNWlic192Qk11Z1haTURBY0c3c2JTQTl5eWdIRWtXVlJjN0g0TGNVdmhfZVFSZG1QQmhsQ1V5d3hZcndfODN5OWNRSGxid2FFcFNVMFpuWG1nc0VHdzk4?oc=5",
-          "data": "2026-12-25T22:35:56Z",
+          "texto": "J.K. Rowling critica filmes de 'Harry Potter' e elogia nova adaptação pela HBO Max - Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWG1wTFczUDh2cXpOZ3BBU2V5YmtJRjlfOHRwZzZkcHNvTllDWlNLNlh2S3NNTWZtU1dQeWlJWWJ6VlhOZ2JjLTNxOXNMb2FtOEs4ZEI4OTlqTjBWMWd0Q19kNTd4YW9PYlJmOTJ3QU0tamNIY3d0dWdwVUJFWTlOc3kyNUFzVThHMzhFVHpWRVpmZm5INVJMbkJqQ0l5cDhINnZyX19PZWFHejNPOGttSjdRQzVkR1oxZUFfVTMzejk0MExQZlBrN2pjLVY?oc=5",
+          "data": "2026-12-26T14:56:00Z",
+          "fonte": "Folha de S.Paulo"
+        },
+        {
+          "texto": "Em meio ao calor extremo, Justiça dá prazo de 24 horas para Light restabelecer energia no Rio, sob pena de multa diária de R$ 500 mil - G1",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaG1KVjBxMjVldVdKMy1GNVE0T3VGVDFMNUV2NWxjS0ZHdy1QSVFUUjhYQXJ3QUJaWlVYWndVamJrUmlETE9nbjVJWFBiaVBzd3VGVGpoNElLb2JKZm12N0R5ZjFNZ3RmZWQzc0ZqUHZOMURyTHpKdGNUaFE3cmE5eGxhaHFSZDRIR2VaTU1sSzAybDFjWVpUblZHRDU2RzhiUkdVS2VnNDdRY0J0WGhNVWF2ZHd1ckZkSWZV0gHKAUFVX3lxTE5qdGczOVg4OTRPdnljVllRUk9oRmpjUXZfZmpCYTM0cWxpUnpxV25ubUNhQ3JHYVZlMUpMY0N0VDA5SlpMSUNMaExZYmZjSEtoSG9wc0x0eXpDejBWeU1SY19veDJNQ2pGaDM2MEV4RkNzSkFRbk5SbmluSGFhWm9lR2NIRlVqMjlicTBsTUZIbVF1Y2xCQjRtSjd2LVhnd1Q3aXBRQmNxbUJoQlJMWmd1N2dMdE0wMzBOLW5JVEpWLXVFSndaYXZ3ZHc?oc=5",
+          "data": "2026-12-26T14:55:40Z",
           "fonte": "G1"
+        },
+        {
+          "texto": "Incêndio em loja de motos elétricas mobiliza Bombeiros em BH; veja vídeo - Rádio Itatiaia",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVQ1ZDA0ZW1GTUlQMFd0U3kxdHQ3ekR5NU1PQk5yT0RWVEFtUjBUcjFDeTN0SkFWMEZMd2xZUE1ybm9LVUFaUGhyOEd1YmhxbXoxV3cyUTh3dWtVYUcyWGRUMDRvQU9NYkdJVzNSOTUzSFd2WnA3Nzg0QXNkcktUOUNMLV9ibmZQalh6dHRMY1p1Z0c0M0YwaVd5alo4SGJtMEVFZjZ3SDFzMTBxLTZ1cllFY2Y1ajJCRnc?oc=5",
+          "data": "2026-12-26T14:39:17Z",
+          "fonte": "Rádio Itatiaia"
+        },
+        {
+          "texto": "Lula presta solidariedade a vítimas e promete reforçar fiscalização em lares de idosos após incêndio em SC - G1",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWHp2SmxXUkRzTDJ6NlBXa0RHVm8tVW5mWGcyU1ljMlUtcS1pZ04wSW5VYXVrc0ZBQ05JOVF5X19wczA1N2l1aUZoTFdrdWhoNEtxQkNLQ3NCVFM4dzZYQzlPLVVCY1JsNnppNUxWTVQ4RDlnSC00Q2VISVVFbFhRdjkzZElkRzJLTFNkanhlNUlDTTU5bkZWcjBOeWhRN3ZkeW9QM0RVMEk1RG5vQUdieHowbW9jZ3RQOG9yNDNrMGxfV29HME05WnRVQ0xuWm8wU0RqdUhlY3pyR0ozTVNYSC1NZnI2eHM?oc=5",
+          "data": "2026-12-26T14:27:49Z",
+          "fonte": "G1"
+        },
+        {
+          "texto": "Mariana Barbosa: Após caso Master, novas regras apertam bancos, fundos e previdência - UOL Economia",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTElZS3RsV0VLNVIybGRLeTluLVJNTFZGbFc2NlZsZkJkeFNqdU9pZ3Bla2tsU2Znb0pCMGVnTjNWQUMyLXVLWGE5enJHU2RJZVI1NUxXOTgxVmt2a1Nnb2JQZ3JRZmNxNmhJby1vWXAyOTZPeTVlVnYxM1FhWHNYU2s2NU9Palo2dU5aRFdMSmVQOXNuNHd6ZElTaVRGOGZPbGo0bUpmVURkMTR5ZjdaNzM0UlpwX1NhTExRUGt1NDR2YUNUanZVTzVZeTE?oc=5",
+          "data": "2026-12-26T13:30:00Z",
+          "fonte": "UOL Economia"
+        },
+        {
+          "texto": "Motorista atira após acidente na Rodovia dos Imigrantes, foge e também dispara contra PMs - G1",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSGRBTzlhQUhPMDdxVU9oRDB1dGZBUHhPaXVYa2pUNk1CN1pzMFlTc0hDWnBMS0ZRMlNzQ1YzanczRVFNWGlQMVhNaGl5VFhHcWw3RmlYN2R2UmpKa1FYQ0FHSkJOMnM4c2xDS2NLVW01dFFSN3BZMlNHVVBER0FBVEQyTXN4clVXRWxBdUxRejdUNTVPd0lRLWpCMmY1emJKSDFSeW51VDBMZzhDeUtHREtKVmR1RVZXbG11TTFUVmF5VklKMnFHT0RmRzZvYnRkUG1DelFRdXZXQVA1MFN6SXZFQmhsd21rSVJUWjdtSF9Rc3p0VzZ1V092LURLUdIBjAJBVV95cUxNLW5NMXJOSEJOS3B1WUNnVjQ3b212TFRTYnZzS0RoN1FYNm1NakJuV0lkRFh1QkQxM3ZJbF9IbmZDZXhZTk5JRU9MZlVIbl83LVdvQUtER1JRYUVGbS1MdWlNRUpRY2tJb29DWnBsRGJSMU80eUxISkVqVjRfWC0zSWlUWGZTYXJVUGN0Ym9XaHhaN3E0SDN2dDk5ejNwZzFCQnFGbXZiU1M3cTNZWVdyUEtHc1dPVS1yYWVIdkRKYy05SWFURUVFMU1XcXBKWWQ4OVR4VEVvWks0b3daSzA1MzlkRUZfQUVTOEp1RU9iWng3cW5JQ1FlQzJXVk40UFR6TVdSbzBZNlVuLXNn?oc=5",
+          "data": "2026-12-26T13:09:43Z",
+          "fonte": "G1"
+        },
+        {
+          "texto": "Roupa Nova anuncia aposentadoria após 46 anos de carreira: \"Hora de descansar\" - CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMUV2SVpWcFJBbF9PQlpSa0xrZFA5YzB2QzE0VHlkMVVqYnJtYWQ4VXFNaHlLX1FWSmZ2WkpCQ2NJdnFWOC1oaHJkN2twR3V5Q21hb0xkZ0ZYV29YLWx6ejBibWkzLVItczFmTUh5b2ZPTVNFb1FVOUpZMkVoSDRZeWkzRTF5Sjhwd3llU0xUVUNfY21FVVQ1cVpPNzVaVDI1ZHFVZFgtZEh4a3o0THNzcV9DZ0ZwNGc?oc=5",
+          "data": "2026-12-26T12:37:09Z",
+          "fonte": "CNN Brasil"
         }
       ]
     },
@@ -335,76 +335,76 @@
       "nome": "Política",
       "itens": [
         {
-          "texto": "Rejeição ao STF cai para 40%, mas segue em patamar elevado após recorde, aponta Datafolha - O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbFYyYnZvR09ZbjhjSDk5SlctdTQ4MTF0YlVmQ0lnSFliWDhkT2ZVYzhaVU1zd0J0Zlhka1FfUGJZczZzelJkYmZYMGlxRXVCZXJzX2ZSci1TT0pXOEpHU0dfeUg3eTY0dHBwRWhGdnJOVFZXVXF2a0ZTZVhKTW1RNUFrU0k4b1M1UWVwanR1UnJySUp6SWNyZmNjNExvNWRhbnk1bzlLa3htcDZ5RjJ6Y1VUcHRhMGZJNzVFV28wYlZKUi15aE43U3p4cW5rZG43VkZUeXBjZlZDT0llSEduekJpQ0RaTEU?oc=5",
-          "data": "2026-12-26T09:15:41Z",
-          "fonte": "O GLOBO"
+          "texto": "PGR quer afastar quatro ministros do STF da relatoria do caso Master - Rede Estação Democracia",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQkZ6RjBZUkdzUjVUSmU3NU9qMC1haTc4bENwLWtWTWFRQXZfQmN4RHRBU3lXd1I5V2dPQnRrVGZlb3c4dDFDMnRLZXVfeUE4OHVxNnFfUVNUclZDUkZ1VG5tTm9NUlUyczJkMGQ1aFhiUnJjNElydXVpT1hWWkhPTFhOeDlPUQ?oc=5",
+          "data": "2026-12-26T17:30:00Z",
+          "fonte": "Rede Estação Democracia"
         },
         {
-          "texto": "A avaliação negativa dos ministros do STF (Supremo Tribunal Federal) recuou nos últimos três meses, mas se manteve num patamar elevado, mostra nova pesquisa Datafolha. Em dezembro, 40% dos brasileiros avaliaram o trabalho dos magistrados como r - Instagram",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MNWtXNWdNNjJacG5UTE1MYjY5aWdaWW0xaWRWLURmUkJWYlNMV1V2Z3FSMTNic3RwNF9ZNDMxYnhQeW1KM0M5N3JmREhNNlFFU0ZlcTdR?oc=5",
-          "data": "2026-12-26T09:15:05Z",
-          "fonte": "Instagram"
+          "texto": "“Mesmo com medo, sigo”: o relato da assessora de Gayer investigada pelo STF - Gazeta do Povo",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGloeVkwV21WTTE5bU5kNndneGNubndsRkNWY1otcHlBdTI5Zm1nbGJnVUxqVG95a2h2MjJybm1SQTBic0VodE9jSjd6aVVzTmtyTkJ1LU5WaHB6eTFDV2dxZHJ6UFpFbnVqNVA3ekJrQXRVb2pZUm5uNVNDVXlwT25KOFdHSHF1QkQxa3dYeFpPbnJZU216VVNyNEQ4Y1ZFSVZ0Z1pkcmdydGQwZDlSNm5KVkVjUFhnZmVZbldQOA?oc=5",
+          "data": "2026-12-26T17:22:00Z",
+          "fonte": "Gazeta do Povo"
         },
         {
-          "texto": "Hamilton Carvalho | O STF, o autoelogio e um mergulho na teoria - Poder360",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbE9UaFZFVkg5bDdLUWhzTjhoUVoyUzJsbWlZVmN0TWxpSGx1cXhvcTZLbHZjWlBKejdIaUhFTUFQbFhwTS1SbzZZbVFybU5vU2J4VFg1azVfbzB4REpqMWExUVpDci1NMTBwc1VKT3dSUmcwZWtkVnUyV3Q5V0Z2NlF3UGlBZw?oc=5",
-          "data": "2026-12-26T08:56:59Z",
-          "fonte": "Poder360"
-        },
-        {
-          "texto": "Troca de ministros de Lula abre 14 vagas no Congresso em 2027 - TV Sim Brasil",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcEx2QUotbkhVZ3lxd1R4UEhRemxVZWxJRmdqbS16ekhMWEhpY2FjbldScEJIWUpSWUFBdmYyMmlpUjRNVTRQWHRBT1pXa0M3d0hxTVRNR1dRc2ZXS0hNVW5UUjZFZ2Nkbko4NU5QcGtaNzFrdkEtOFBHU0o3R2xZZjFGbVJIdEE2bEZlUmdDLWxjcHFQdmItb0JQMmhpQmJZaUFnUFZONEZGV2o1Snc?oc=5",
-          "data": "2026-12-26T08:56:44Z",
-          "fonte": "TV Sim Brasil"
-        },
-        {
-          "texto": "Lula vai criar assessoria para assuntos econômicos no Planalto e quer Guilherme Mello no posto - Estadão",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT2hqWlNoOTlBdk9LQTR1aVV3eVdXX090Nl95clpDdUtLNWNzbUlhNmJZaC02ekRYdGQxT2RibnIzUE1GYXVZQnJFdGNlV3lwdEYxaTdLRGhfSW9zVnlfRWtDcERPbWpHMlY2VXgyVEFmU2RTN1FkaVhvYkpDZG9zM0J6blZKUFBHclgzSlRTOVhEQVJNcXFzSWZ1NjJJcnVPYUVURm1PVnVYZlZ0WGVqaHh6RDUtOGpTS0t2dGpPYUJzTExBUzZBZEl3eEdwaVo1VURrSWlXRV9iRVMxN3BDd3FkRi05M1Q1SzJTYlBSYUdVNGw5SXc?oc=5",
-          "data": "2026-12-26T08:32:48Z",
-          "fonte": "Estadão"
-        },
-        {
-          "texto": "Congresso mais à direita deve ampliar cobrança fiscal de Lula, mas dificultar reformas - Estadão",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSFNxaTZfd2NfaW1Ja0IwazRNdmtORFJfVzltUGRQdnJSbWhPNi1HdTNZU1R4VGVPVGt5am53bTBoTzFOQ2FucnJhRmsyWjlYaEhsTHJfWUJxendqbkJYNlZLNEJQNjRCYjJ3Mm5YUVlCYWw1MHJIS3p2VWM4anJtRExGRlhqUXFkdWxOVGw3cnVud2xlRFd1dHR1amNGTzE5SkJUbVhnbV9oY3pROXh3S21kYjU2dnNiS053U3hQNNIBxAFBVV95cUxOeTJhRXB6M3ZROENweDlFTzRIRTJVWlJDY0FqSkFqeEVxdDZtS0huSzc5Rmlpd21Sa1lIXzllUW5zam44bVBRS21CajJ2cXplMjVmR0MtQ2EzZ2FpQlUwb0t4TDV4YTV5X0hxeEo1NTJVS3JqbDQ3cFNyY2FfWGxpMmJKSVVXRzRzSzdmY2xVc3ZSZjRCSVFhSUEtSXFMYTF2MzVqTXREaHZYLVZzd1FYUWhpZmVGc1M2NkVDbHVHSU1wc3dJ?oc=5",
-          "data": "2026-12-26T08:30:00Z",
-          "fonte": "Estadão"
-        },
-        {
-          "texto": "Ricardo Barros e a lógica política do Centrão - Correio do Povo Penedo",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZTVYV0xsMXd6Q0RyWDM3X2JOeGE2MEZRbXZaU1plWlRfbnpCUE1hSlVjT0M2RDVhWHBUenFsUHlhQkZRaDBvTmRxOGVZZWY5bW04OF9HSi1wRHNJUVZjMXU4Y29hNlV4bnZ3M0pyMlJjanVCb2k3dk9ObHYtRXpLV00tNWZ0UG1jUmtpdDh1VHR0ZXNTZ3kzbEltN00?oc=5",
-          "data": "2026-12-26T08:21:03Z",
-          "fonte": "Correio do Povo Penedo"
-        },
-        {
-          "texto": "Nomeações de ministros pelo governo Lula podem abrir 14 vagas no Congresso em 2027 - Portal VV8",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNDQ1clNDQmNEekVOMEI4emdGejdfTG5NdTNwTFJBaTQ5dDYzSm9DdUk3Q1ZvSGtESDF4YS1kank4MUo0R3VOVDBNaG14MXE5bjhfaUVBOFI2aXlXQWJRRXlsenN0VVVlMUpUWXR3ZUdhNXpCVTJoNFJtUldUSWlmTUF3ZG13cEhjVXl3bHlEQzVMMGFid251NTJoR25ucFphSHRFMzA0RzVwcGVpOTFYX2FVRjJ0el95Y2VNT0V3?oc=5",
-          "data": "2026-12-26T07:46:15Z",
-          "fonte": "Portal VV8"
-        },
-        {
-          "texto": "Janones pede para arquivar caso de 'rachadinha' após acordo, e Fux vai decidir - Folha de S.Paulo",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNUJZcVZsd3VWZVh2clNHOUNnOEoyblU1R0RFN0dQcVV2VmY5MWVLanRWZnV4ZkJkZURzV2xjRmdZcVVRUUxkc01zWGx6bkpSdk1STUhHWDg4T2huMlRiUHJoQVVkRk9HNE1xakRPUWZnTFg4UHF3UnhESWJfNFF2c3JTUm5mMTNUV1ppRFJ1VFhPbV9SeGNucjJKSml5TEMyVVFfbXJPS1RMdUFXNVlHUlA2MEZvSnZTRjdSUUhNQ2xxeEE?oc=5",
-          "data": "2026-12-26T07:00:00Z",
+          "texto": "Lula diz que jornalista que criticou canal de Janones deve ser 'miliciano da comunicação' - Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc2FhSjFlOGVuNWlKZGszU21YdkN2X2M4ZlpHdUhKRGUzbzFBZU9XazZWRUs1V3R0TTJxSm9tMXJGX0c0ZWs5RV9QQXg1U1ZlOVF6STVjT2hJNHMtNVpVNk4waURnenF5dm9LMm1pYktNNjRLbUFvMDFPWXAwYUNoTEhtd1JFQXNCS0lXVl93RHZRVS0tdkdFa1pzeHNYamlSVUphLTBmaTZqbGtONHZEYk0zSzBoVlZqbV9wOFlDdVVRb21NRGd5aFE0Zk5QSzJCUkp3?oc=5",
+          "data": "2026-12-26T17:17:00Z",
           "fonte": "Folha de S.Paulo"
         },
         {
-          "texto": "Juíza manda citar Lula por decreto que amplia atuação de Janja no Planalto - Metrópoles",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX21oMlpDMEhJTzZRMzQ4bzUzRFhublVJUG5BQkFBMnZvSTI2TUtkd0ZUWGg0TmQ2UTVlOFh6Ny1fck9hYmFmM3FQcDJGVmpzRlp0MTV5N3lKMHRac2J5NmRNR2cyckp6VlVBc0kzZ05NSnUtR1YtNTlHRkw3REtZYTNQMzRuT1Y0dENDWGgzbG9UUGE2Ri1JZmFRck9XMWxFRTQtOFk1OV93cUtZUmJHX2J6T1hVdmRCTFd3N2F2a0VLaFE0R1E?oc=5",
-          "data": "2026-12-26T07:00:00Z",
-          "fonte": "Metrópoles"
+          "texto": "Dez pautas polêmicas que estarão à espera do novo Congresso em 2027 - VEJA",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSV92SGFCTElJQXB1c1p3azIwbWN5UE1ScFB4VjJfTmJTdDhWaG1VQ3BQanNWcDNjZGFFS2lDLWJPeHdtRUxYS3VnS0hOZTRTeElwX3JTTms4Qk5lZEJHMTB6Q0s3aDlacnpDOVBxVXppZ2NDZm1ONWZsZkxpRVB6OWh2Qndid1lVNEE2WXE0cU8yRzFBUXgwLXNkTF9xVHVOODBJ?oc=5",
+          "data": "2026-12-26T17:11:13Z",
+          "fonte": "VEJA"
         },
         {
-          "texto": "Fachin deve se reunir com Mendonça antes de decidir sobre relatoria do caso Master - CNN Brasil",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUWNDVzd2Rk1VS1F2emNZanpveVpjUjFnQ2k3NnpNRlBKeXAwSjIxT1BrM0xYTkpKSUZhZVZhVlZWR1Z4ZHJMRmZySkFfcEROOGlrUjNCWWFoLWRuc014YTNIdTJOTGtsbFdOQjJTZHZXcndhU3N6NUFObkk2WjRnRnA4LTA3bF9WMGoyNURCYnIzRDI3dWw1djZ6a08tMWpQc0F5cmNhdGVTNldReU1pb2t6MGQwbVhEVlgzRDdR?oc=5",
-          "data": "2026-12-26T06:30:03Z",
-          "fonte": "CNN Brasil"
+          "texto": "Congresso será primeiro teste da coalizão de Lula - Portal Terra da Luz",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDQ4TWRNbmcxZXBXa3E5bXl0aDVaMnZRb3BLbkRySWxMaXlQMzlrajgtc3U5Zm01QVhBQzRNUUpua2V3TWdVbHRCazFROGNlUXVVdHkxVFdHLVF0bUxuR203cHdVRWJXOVEzdjctMmxueHl5aHc4MkVMemw1SnJIR3JlaVd6dXRBN1NnWGYyWkFkQkp3MTVvTTF5a1BpVy1Ma2ZJ?oc=5",
+          "data": "2026-12-26T17:09:34Z",
+          "fonte": "Portal Terra da Luz"
         },
         {
-          "texto": "Pedido da PGR para tirar caso Master de Mendonça amplia guerra por relatoria, e Fachin fala em análise rigorosa - O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNajZISGJKNWJXeTN2UjlpYlNZWEZBUndnWHdXSWQxR3ZJc0ZwN1ZQZ2U5UmhzUzBXNk1oeTFfM2llYkVISm5ZRkRVTzB3WmJ5WEkxWDIzQU01ZDB5amI2ejRQUmVZQXpzTjQ5aE4xWG84UTd3UW9EX3prMzF1VG9xVzIybS02c0MtV094ZF9EaGZ6M1ZQLUE4bFk2aWt3Y3gzanI3b3FjOXMweWtfTUlsa1NJQXVTZXFhVnZwOTBVeFVXcVNzeHlFX2g3TjUtRG94UUF5X3JlZFZlRHRHODlFbWFKc2haalRtbDdZNm1RZGdSR0dJMHk2T0tIM0FwQdIBjAJBVV95cUxPTzA0aXh6LUtyNDJ4R2xReGFGS2E0elI0b2JmNGhCZWVyYklJUDlBY1FJZERIYVVXRTNKZ1lpU0gwMXl1d09qZV9oSi05OWNDdGZJWEdzajMtWmdyTnVaanV0UjM5cm5reEFuS2U2Tm1xRTRDSEFOOThVR2dwVVFVYnA1RXpaSUxjYWRaUnFUX1BMM1duTmlycWJmdGFyNjY0dFRFQU5QMHRMa3VwbExwYmlicW1EOHJNYWFEZnFtaDY4bFFqRVBjYmgzaS1sYnlCS25fU3lnanh0RUE0R2xoNGRvS3Z4NnpzMWUwT1NmYnQ4UkJTTGNEZXk5djVwLWFpWndzUHJnMktBenJR?oc=5",
-          "data": "2026-12-26T06:30:00Z",
-          "fonte": "O GLOBO"
+          "texto": "Fachin dá 5 dias para Mendonça se manifestar sobre relatoria do Master - Agência Brasil",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlNsTDJUdjZWMkhFaUY4SHJkbFZsa2FSZms1RFhOZHhINU1aZUduaWd2dkE1V05VTWU0ZGlaeVVrVXdQYmJsRkpiMEVJUUR5SXN2MmdyRWd4bEZtTHRRY2s3SGUweElCTnZMQ3JMQmFuS1hoM0t6N0o3YUhVX2xPbG4wa2ptand4akt1MmFIMXpJUDhTdzlldDhlaEMzNElJVXAtUXY0MWE4Ym5zWEhvV3NkU3J2eW9YaXFIQVBiVlpjZVluc2pDV3U1VEVZUUZLRXl0YnoxdUpNWmdlOV9OWg?oc=5",
+          "data": "2026-12-26T16:55:00Z",
+          "fonte": "Agência Brasil"
+        },
+        {
+          "texto": "Fachin dá prazo para Mendonça se manifestar sobre troca de relator do caso Master - Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV1AtdjZjQ1BJdURoZUZLeE96NXo4N08wcmtmUGd4V3JOcmJuejU2MHlNemkxOXFtNUdjUkxEc3B3N0hCbGpMSFVIcnFaVElrVy1Wc2dVczhQUE1yWUVQT1ctUHNKdkZ3dENlVE1pNU9GRHdUODVMbTJScmo5bXR2YkE3TzlEM2RjVWhSdGJPekllcC1teDNtQjQ4SmlwbTJvUzZ1MVRMZ1Z1SGx2S0w4NjhXVjN1aE9McnhFdEdzZ2pDN2xBWEFvelF1Zw?oc=5",
+          "data": "2026-12-26T16:54:00Z",
+          "fonte": "Folha de S.Paulo"
+        },
+        {
+          "texto": "POLÍTICA | O presidente Luiz Inácio Lula da Silva anunciou que a governadora do Rio Grande do Norte, Fátima Bezerra (PT), será a nova Ministra das Mulheres em seu quarto mandato. Lula também sugeriu que Gilberto Kassab (PSD) irá para o Ministério d - Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0Zmtrc0Rpd1Bnd2YwTHplYnRFX3B1cFBaMi1HaFFYdFhJNWxwY3ZPSkFxdlByN1RncWZvN19Yc1A4TF90b09FaEppSFg4RFh6RWc?oc=5",
+          "data": "2026-12-26T16:51:14Z",
+          "fonte": "Instagram"
+        },
+        {
+          "texto": "Fátima Bezerra é escolhida para comandar o Ministério das Mulheres - Congresso em Foco",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnNKM2E1aF94Szd3cGY5RDJtbkp1Vy00ejRlMmNDM1U5M2dHZ0wzYXFzNTZVNVh5UHF1aW5UdmJxTkJnLXBUWm1VVmdweWk1aHA5b21MS0JiM2hoM3A0UFRzRHlqZEFyVE53bW83SE9ZWHVNS0dzenRqcHc4VWZpZm9uUm9mZmxWQU43bkxfWTJEdWJLUGY2SVNpcmUzc3E2TnBPTkxfX0k1NEJTek5CUjFQamFOVDg?oc=5",
+          "data": "2026-12-26T16:34:00Z",
+          "fonte": "Congresso em Foco"
+        },
+        {
+          "texto": "Nota à Imprensa — Planalto - www.gov.br",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQlp4dVM1N2d0YmV4aFNWdHBleHE5al9RSlBoS2J4ZDVZbHlrdm5YaTl0c1BGT3U5MDdvMW1iUnJUNUdlczR1eVRCOVNUVHJSUkpNTFZTWmVKSDBDYWJ0MktVa3Q1Q0dETHJYZ2ZVaTlKOXdFeldKNnhFMDVNZHlaaFB5WXQ1LVcyajFhaXVwMXFVcUU?oc=5",
+          "data": "2026-12-26T16:13:00Z",
+          "fonte": "www.gov.br"
+        },
+        {
+          "texto": "Lula confirma Fátima Bezerra nas Mulheres e Kassab nas Cidades e cobra apoio no Congresso - Brasil de Fato",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc0tNV2F6Z2czbXRMU0hEVVZQQlphb2w3SGNlMDRxQmVUU3lvclc1OHpTQTY4RUJDTkw1c05WSEcteDhIUVpWWmc2ajEzNllXajBsU3h4SUs5Z3NGM1EzMXNCbUVCbEp5cllRblVYbXdteFVZYWxVdVJ2dm1KWXRXQ1ZFYlFaV0pteTFFNVZWbnVTb1FOaTNlUV85T0JWUEJQOEVGYmtMSG5CenZZQUlhbGJlTEZ3QV9NOF9tQkUzLV9yZUhfR3hxWUhldzNZUQ?oc=5",
+          "data": "2026-12-26T16:12:00Z",
+          "fonte": "Brasil de Fato"
+        },
+        {
+          "texto": "Lula confirma Kassab em Cidades, anuncia Fátima Bezerra para Mulheres e adia lista final para 31/12 - Estadão",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZlFZcGItMkVfazMtbUJEWG1TdERaWVZoNzJfVlJHSTdfMTE0RmVkUHM2djZOYy1CcWh5MWpUTk1jRmIyNjRiOU9oNXptUWNFZ0xYT2FMUlpCUE9mWjZaWFN6NXFTUDI0NHRucHA4SE9GNGlpMXRIZDlKMGR6NFByUW0wb1lBdFEyRDFkOXZWNW1ySTZsZU04SGpfaVFZRGhDT2RnNFJiWUtodXJKbXM1b2xuRTVyRzROZnZCSkxULTRkcWdQOWp2TkNZZWd0d9IB0wFBVV95cUxOVERzUjJ6dE9qRUpyQi00cE1kZDRLTGs5ak96am44Tlh4SmQ5N0NfSHBWaHJZV2JmcVB5Yzl0LXRaOC13bDlnMmUxU0N4cUpsR3JvOUhHZG5vQVRuRlJNTnlic3dKOVBCbFVwV0dkWDJNNmx3TnN2U2xzZjY2Vzk3NWVnd1l3S0FYTExLWUkwWXBUQjMtb2VsanM0c21QUWdmTEFMdTVpbDYyekthTzB2dUFZTjlxQTRLaW1PSjJHODNaOElpNzV3VktmSFZvTm01YWZj?oc=5",
+          "data": "2026-12-26T16:11:30Z",
+          "fonte": "Estadão"
         }
       ]
     },
@@ -413,76 +413,76 @@
       "nome": "Entretenimento",
       "itens": [
         {
-          "texto": "Rei da Pornochanchada lembra fim da parceria com Vera Fischer após lançá-la no cinema: 'Cachê elevado' - O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSzBrRjhZdXptakpYM2ppLXAtTzA4bHVYY0pTZTRJXzFSaVB3cmMtQ04yX3pGRjFDanloRTREZ2FfdlFZbG9XYlMzVEU0WlpLTnlFTkpTNVAzUk5iNjhMSUVRUlB0TGpoRkJhNkxBS3JwdHk2Qy03WU9QZUNESkpRREl2ZFhRbTBYa0hzMDJVbTkwQW1iR0xiUC1WbzRHbFJ6ZWJHLVdlb0l3SUx1X2VUeUI1cGdsRGlpS0pvUkp4bWo1V19PellJb09pd05wdjBiTVB5U2V6RUtPTEFHajJxSnJlNWdwWWR2TUZnOGxNTTdjVUV6SXpRTjV3?oc=5",
-          "data": "2026-12-26T07:02:00Z",
-          "fonte": "O GLOBO"
-        },
-        {
-          "texto": "Endereço novo e muito luxo: conheça as mansões dos famosos que se mudaram em 2026 - O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN0tSblkxZUZYUU5Wak5NUUx2cVZqam9uM3VTUU5qakRTUkpVSTUwam9MTDY0Wlh0dGRwYXB4NVRCd0ZSMHFvMHdsSGZlTGJoYXgwWElmQlNUV3h6bXFBLVo2QXFnUnZFNXVCUzNneDA5aW8zcktXT0JaRHhXZS05d3lYQWZ3UGZ0WVpPaFJzWTR3OVZOYnNkZVE3TE1CbnFNTzV3Z014ZFllbEl4TTl6QWZFOVNSTktMRHFMSDNyR0dTQWlKOGlPMFVIR212RUZJaHp4TdIB4wFBVV95cUxOQlRqWWpzMVNHVVhZaG14N3pOTUtSZGFMRjlTMThlUEFZMUZUb0ZEaldNbnl4am53Q3NlNUFTVGlqallkUGNlWXFlZzJlbndSZ1dFYU5QOGFKaEVuTTJBT25VYU4ydFV2U1JERWRMTlpqRnhwUFo3RV92RGlwWVBvWWZSM0JnRXRvamdnVlBYVHMzNTRudVpfb1ZRX1ZPSm9HSkxuWmRSeHF3eVRDVTdpRDVBY0ZtXzRsZ2xyUXpPeHNLc2ZveURSOHF4VlZzSktnWXB6UE1iMDBKMWNCVmxMU1hfdw?oc=5",
-          "data": "2026-12-26T07:00:01Z",
-          "fonte": "O GLOBO"
-        },
-        {
-          "texto": "Primeiro trailer de 'Avenida Brasil' mostra reaproximação de Carminha com a família e novo vilão - Terra",
-          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNOXl2MkZqdHh4Q25sbkRjM2huTDNpcDBhQWktaFZaWVF1MjBSVXZuZjg5LUNEd2JuQWEyTndISjN6Tmx2emdJR3ByV2pQaEI2cUxHZ2hoRUhZbFZ6ejJIX1ZRdzJVMXVwSGZoX2VubGRpalRSM2Yzbzh1d1A3OGxKSTBLWm9GeWZSWjZxeWlOYjVUZnEwTjdMT2ZwZTFBcFYtT2RVakxZbkltcnNyS2N5Uk16Nzgxd0pScDcwQUl1dVpSU291NmRoSFBYMy10OV9aUXNvM21fdnRVRzBES0pwMzV1TG54QVl6UG9Eazl3TUxiWlg3RXFpTmRBQXBUZUk3LTAwclhuZHN5dUJjVHoxd0xScw?oc=5",
-          "data": "2026-12-26T02:14:00Z",
-          "fonte": "Terra"
-        },
-        {
-          "texto": "Quem Ama Cuida: Ademir descobre que foi passado para trás - Gshow",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWjd0SEJuUXNkWTA0eUF2VlJZRkxVLUROZGhDNUgzbHkyb05zOTR6N2JnY185ckhyOURWakZ6TGNBN1puWG1VeVJwVnlTQlZQcVlzaHpHUk5CWUNGd1c1SDBmdzEtNktncVZuYmZJeTJ1T1NEbHlxRmhFVVkzTlJGcFV0Q3hWeUhWZDN0T3BuMm44a0w5VHg5S2FrS253U2VRZ2lhekNZWFNrRlVzZzRHQlQ5QUhBRXdXbldrRV9ZTkI2UXFFbW1F0gHWAUFVX3lxTE5xY2RxNGFuXzZMQUFrVEp2UW16N1dEMFdnei05Z1NMbm5TbG9ZOHpGcGIweVFTRS1BMzlmLUdTWi1qSW10dEVuWEowT19haWtlcnRsZDY4VHkyYkt0R095OXRIWFdNTlJzRWJHTkJUSEJOV3lXVjREWm5TU1E2Qlp2ZFlja3VCOFdWNzkzRDZROWZPaGQ4cXBSTTVRSTg4MG80aXpxZWNLV0JwamV4TWJmQVhUTS16X0hQT3J3Q3E5QnlzWi1XM3lPdFpPX2NUQnJaVG8zNHc?oc=5",
-          "data": "2026-12-26T02:08:07Z",
-          "fonte": "Gshow"
-        },
-        {
-          "texto": "João Vitor Silva compartilha clique raro de beijo apaixonado em IZA - Gshow",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMkRrd0x0dllQV3pEMkJwYmZ4azYySzhYNEZPLVRlSlpMa3cyMUNIWHNkN2pKc3ZPTHY5bVNKcHpuQ3FZRGxXdjROTG1DeDdEbHBSb2ZpSTJfUlZHTHBobWdUYVpFN0h0VEpnWVBlR0dQcHNHa19Ra2dSRlYxbWNKSk9jTWRaczM3d01LdDFRTzlRb1JEU0dnZ0l6WlV5ZU9UM2pIUzN5dEtlQkpiWFdWaTFFYkN1Tk1ULTBPMXBGZ2hrWVXSAdIBQVVfeXFMTzNqeTlEa0djMGRhbzdUM2tVd3JDXzJmaVdUdWdPUkx4al9fSlBtVWxZSTVjSm5UODJPTlpITGFXUlNVX3dUSi1HblZXX201dkpRam5QNlU1OXZkM1EwUUM0MHpoY3R5b0Y0aXd3TktyUllEV1BwSWRtQkRwQkpWTjRFVWJtNGtHWlRXY0RZWjRhR2Q2N2dUdkhvQ1NiLTJTVW55VDFMZl9Nc1lyZW1tYnhrTjFTZnlFUkRLdzZwQzUxOHNNRjZ3Z0FMeW9xbnFReWxn?oc=5",
-          "data": "2026-12-26T01:30:10Z",
-          "fonte": "Gshow"
-        },
-        {
-          "texto": "Vini Jr. chega a Japaratinga durante o feriado de Natal - Tribuna do Sertão",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUi1BaUNjVHl6Y0h2ZXJnS0NkUHJXWVhwYTFKWk9pS2tONmNfMjJwWWFRV3pFZU9zZHdGU1hRcDVsemcxM3FBdFpQWnh4YjVWWXpPMWx5MEhGNllzYzAwWEpBRE1EdWRzNjMzOTJnckZIQWFPSlRuS2UyU05XdkJMMUZKZTRiVTd2YU1NNE9pNmVrRjdjN1lKNUVXbkxuLTlBYVpCMHFOalJ2RkhHSnd0QU4wNVZEODZ4?oc=5",
-          "data": "2026-12-26T01:11:00Z",
-          "fonte": "Tribuna do Sertão"
-        },
-        {
-          "texto": "Mãe de Shawn Mendes presenteia cantor e Bruna Marquezine com bolsa durante Natal no Brasil - Globo",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTGxYYmJqYmExTi03YlFHYjZwdmhIeXRXOFE1NnlmMFUtUVZGaHFEOWpjMEdLSXAteWZHY0t6eHlxUUJ6TW1fYVdMQ3FwVjhENHpPQXcwRmJXcWI3NV9PWm9XSjJUQ3IwM2dYM0RQVTh5MGh6ME9OSjlGdVpSNEJEbGFwRDlpMlNINHpacWNHN2g2NWEyeF9IWm8wNUZJS1FEa2s4cFU2TVFNazAtUUdNUkhjT3dPdGF1ZWctNFFqc3hnSVRURzZ0QTlFdG9ZckZTSldJOHJCT2pNN2o3RXVGcnVoMjQxWUZJNEw00gH6AUFVX3lxTFBUY1Fuc3FibE1EVHlpOFVkOFNVQUpQSjFLbjg1dklDdVJQTktwWUJOZ05BX0RaeWRpS2JwTm1jQ0haUFdxaGVnVVR3TFY3NlZaMDFiZ2p2SUhsdHRWOWFzX1N3d1FyWWEtSURBOHhaTFFUWVMzMzNlRkZHQVNSUmdWSkU1LUd1bld4b0VoSVNod3ZjQlRpcllVbFp1bkF1dllCb0hCUE5KOWR2VXhzUGpEckVGTklkb3dueUVMMzNLSTl2WkVDQW4tbXlhaHJBdElvTEJ3MTlUV2NYa0VBSGtpbmlQWEhjZm9vbmxmWHhocUZDTkRXQ3RWU0E?oc=5",
-          "data": "2026-12-26T00:50:58Z",
-          "fonte": "Globo"
-        },
-        {
-          "texto": "Como Tom morre em Quem Ama Cuida? Fuga da cadeia resulta em final trágico - Notícias da TV",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaV9SLTNfTVU0NElzUE04ZklkNmdaUUlSbE0zdkxrNjdpRXhmV2FWOEdFQlJHQ2hfWGdCTWhVWGwwX2tJUEpxcjJSdGdwVXBqWmtqVEoyNG95N1dFdTNaSmZTTDBjV3hlWEcxTVhhTHoyNDVQbUY4LW9xczdyQzM4UUU1Q1prQlhNZ1h0SmxkNll3S1VCdFVTTnJuTWtnRFplcTNSRWpnY1doYU45UnR1N29aeEh3R0dmZGllOHNTZ2RkUTh2dEHSAdQBQVVfeXFMUEc3c0p4b2V5V0lsMHI0MmtMU3FDSldMeGJVR3JncG90NUItRFdFV01jNkFvUGZTbWZhem1NQ2lHZDQtZkR4QUFIVzliNmtXMWIyX0ltTElnemRnYWh1T2RJNVRVRkNhZDR3aVJFeUF4QUxlR2dXWG5WbXZYbjI4eklfUFR1ZDU5TG50UWw1YUpFUWdsY2Zsa3I0SlA4V1Ezckc4VUhROXR4X2dzT2tqN2FrUlNvSktkekwtVEJMYzBVcExnczFRMngxWmhrM2lkTHhDWHE?oc=5",
-          "data": "2026-12-26T00:30:00Z",
-          "fonte": "Notícias da TV"
-        },
-        {
-          "texto": "Resumo de Quem Ama Cuida: Próximo capítulo da novela, sábado, 26 de dezembro - Notícias da TV",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTHFFRC1TSW5zVDZFNzNJR29ZZW5YdTh3UWNIQ2I2RVhnX0pTeW41RVFKNUZhNzRGb01OWFpKU1B6bWZZcTVRTFg4ZWxxNFJaZWNpM005TmR6d2VJMkxVM3h0NVFzeVVHRGdUTUR5UDMxWVB4N2ZFWVhtVkhZREdLNjV0Yzk5dEdlaE5iVDg5NTVZZVFfcWhDTTBaQ1NYMDFLa0V5Z0J1aWZiRk5UMFRCVjdTelUwdGs1bHJrZmhFSlVtbzRSYzNn0gHWAUFVX3lxTE4yVUc5WnduLVdwSUtaNWxLS2pmODkwUGhvNW40S2twNm12eG1YTTJONVRGc2M1RDVWVkhjenF6OXRDbnJGTDFNY3NzUGdIVUlIWjl6eXh0WVhnckdNOWhxZlQ2aWN6czFqV3FiYWprQ3FTekFobG1tdExBbVRxcFlaUUZPN283aXRtcU5NVnVjSUl3ZXBQbFZVNlFGQmExYndjX0dKdDRmQ21VWnJXeXlsRG10WjY5eVRzeDBSS3BRUnpvSzhTVHNjRHRPUkZTdzB6Vk5vN1E?oc=5",
-          "data": "2026-12-26T00:10:00Z",
-          "fonte": "Notícias da TV"
-        },
-        {
-          "texto": "Nora de Leonardo faz declaração à família após fala homofóbica do cantor: 'Meu porto seguro' - UOL",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMWV2Y3VCRE1LSXREcFhPM2FCVG9iZGhYVC1xaUJYdkdFRTBhOFJRcVRtQVIzclVUcWFYcTRBeFA4V1BEMEFVVHkwNVhzajU0UE9HVGRmSlhkVXhRWEJGUVEwbFBMazJUZkZ4ZUU0UVJfSDVpd05Nal8zMkVGZEQyR051eDZwMW5vZldqSUE5UW9NQ3pkajFUQWtxZHpCdU9EakYxeTNlMnZjVTlUOEV6TnlFMTlsa2dteGpSUGtDb2lMSmxfWTdILXhXa1Etdk9CTGIxS0tLV0VXOEpQ?oc=5",
-          "data": "2026-12-25T23:36:07Z",
+          "texto": "Pitty posta fotos de biquíni na piscina e mostra tatuagens: 'Tropigóticas' - UOL",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeEJqZUUxRFh0WEkzNzRBaUplYmMweDNNeUZqc0w1N1NtZlU2djdpOExQdW1KTXgtQ3JWSXg1ckl0SlNFelUyRHNmTHZ6UDZqenZtU1VHQU03Rlh5cEthOVVmaEVxZE4zcW91UkwzOXFQeEZiU2toa1Vyeng0eDJVZjNvN29IRFkxZUhxZ05IdjFjSjkwSUhqNU5MUkI1aFhHdU9MWHNiUFFNZVpnVEY2cEkxUW9oQkVXc2VR?oc=5",
+          "data": "2026-12-26T16:58:57Z",
           "fonte": "UOL"
         },
         {
-          "texto": "Virginia revela o que os filhos pediram de Natal e web reage: “As personalidades deles são incríveis” - Hugo Gloss",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRdTdXNC10S2VBVGZsVFhKMUgtd1JYOG1EMHhjQy1qdlVkczREZ3JpRFdDOXBsOGNqV01xb2x5U3kxdC1wY1RfUDVhbF9vZWk0bExLUWFYWF9GYkFyX2FXVEhCTk1Wc2dUY2g40gFwQVVfeXFMTzRTRVFpYTFNX1B4bGMxd2RlVkpjeC1XVXFnd0RvbF9sVkFlZXhic0ZsckxZQzNpcTRZVHo5Rkl6TGwzNHI2Sm1oT0hjZFoxOXYtVk5qTG90NXZFMWl4SzBQSHUwdnhZSnJzVTlPNjJobQ?oc=5",
-          "data": "2026-12-25T23:01:48Z",
-          "fonte": "Hugo Gloss"
+          "texto": "Virginia Fonseca lota jatinho luxuoso de amigos e embarca para Réveillon em Alagoas - Gshow",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZkwxXzdBYTJ1OWE3NTRUVnluRUp4UjhYTEFwRFpVd3lXdF9XMFR0eUFIVncxN0tPOUdzaFJwa2c3Q0J5THZVQ0x3UmZCdnQwVEthUHp2anBPdkdncXBZbE41aXh6QnRpRmVHTkJ5M0JISVAwX3JjdzdoLXZYVDBwMG9rYVhwc3ZuaXc4eE9DLW1YZXpQWTE0UUp1SXhGVUVhNGozeGowMHhjS1U3ZHVzR3hVMTJJN3dfaG1uVHZLalJ6WEp0RnMtVVpJbGd4N2kxTENORWg0UDPSAecBQVVfeXFMUGhlMkhLRXgyRXJHSW1WWEJXQ1FyYkVNUjB1a3NWdkVaWEMxYnVUSXFYVVdjR1ZMTmU0SmQ4WjBhSF9aUjIzQmJuVUVzOUJ3MlFPdVFrY0NuYjRkV1VuZEFTcHBrMi1OdXNqWEV5WmFkNjdTRkQwTzc1LU4zLW5FcFJ1SzE4QzVuZlJMd2ZwRlV0Y3hPUWhwS3EySUlxX3B5eW9UbVVKUEtFbWhibjVYOTFDUEJJWGNRb1NWcDExUlQ0eGhfSmxEaklZZTRLUWotZTlPODdieUtPUFBrM3M3SThzVmVReFBR?oc=5",
+          "data": "2026-12-26T15:31:13Z",
+          "fonte": "Gshow"
         },
         {
-          "texto": "Aos 52 anos, Hilary Swank anuncia nascimento do terceiro filho no Natal - O GLOBO",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSGxJSVU2TV9YOG9GV2VLSEFSS1dhV1hwZGNYd3BRcEZFLVdqb3Z2eW5lSEM1alRYODB2MUdYcHloekNlU2hTMEVrZ2hLQ3BkR1o5OEJmNW1qSTYwSzlYekp4bHJQNVN4a0ZkR2ZHLV9kWGxYRVVYWTcxa3FrVmIwcGFpVjM2dGp2NUZ4elJlNjRkNUU5eEdzSnp2VUEzWHNLb1FxdVlybVRPUy1KMVhTWHRYZmpGVy1MSmhUSUFXY2t1MW41c0JB0gHWAUFVX3lxTFA2NW9oZDBONURUekJwR2JDOExTNjV2LW9ZMlprZ0V3U3hyZ1I4MHNJdnAxclU0aVdROE1rZVF5UjJhdXM0TUhHQk1GLWJVdHJHeXFiZHhBc3BFbENCamZveUxSTko4ZUVWZU4wQ3hUdDkyTkFkN1pMZFBLX0E4TjlqMXFhc3N6S1RUSm5EdXVZcHNZMFlyWHZYZGg2LWVRQjNRWnJDR3FCZGR2WW92Z1IwSEpOWlhtZV82Um1wVkYwelJ5bVNMc0VWYUdra0RvMWdaaDU0b0E?oc=5",
-          "data": "2026-12-25T21:33:05Z",
-          "fonte": "O GLOBO"
+          "texto": "Ex-BBB Aline Gotschalg passa por cirurgia de emergência por gravidez ectópica - Notícias da TV",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVjBMcTcwN1ZEZ3FmWHRKSEFVdUg4M2dwRDZhT3EyNzB4YVI2NGZ2MlZjNkhJcnVVUjJnVHNqTUpGSHdvNjdraFVhcDl1MW9veGppV0xjN2ZBcDhXeHBNVnFXSGhkVTFqckJlNlpjNGhLZ2NTTkxFc2dVS0hOeFVmbnd3ZjZ6cWZZOV81b0NRZWViVFpnbkFpZGdESGJHQ2NMaERnYTRwcWJSZmFLZlZHS1FLNW5CRkUzdTVuTEQxSUwtVFkzYmFWTS1hbGVDdXRPRnRz0gHiAUFVX3lxTE9rbUxoVXNQQ1VxQS16czVIZ1VZUzdrZWo0MldqX2kwSzg0Y3FvLV9TWWwzNmEzYkpmbklrQ1NtY0NTRV90bjFEeU5KTWpFU2hvX2pXX2JtbzkyYTZMeEdhckxFT0Q5VGJ1THd4ekx2Ri1hUDVab1dWLUJmV3FOcl9PZVNqUmU1UjNibi1OcC1IVHNTeFdTRjhHOUJ0OUxtTGNnN0R1MkJ5dHhGTnotc1Qzb2pZaV9kX3BJNGFYNXFqcUdkWDEwS3BhZHVibmFvSHZaaWtyUzBKSGlxV0FzckVQbFE?oc=5",
+          "data": "2026-12-26T15:05:00Z",
+          "fonte": "Notícias da TV"
+        },
+        {
+          "texto": "J.K. Rowling critica filmes de 'Harry Potter' e elogia nova adaptação pela HBO Max - Folha de S.Paulo",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWG1wTFczUDh2cXpOZ3BBU2V5YmtJRjlfOHRwZzZkcHNvTllDWlNLNlh2S3NNTWZtU1dQeWlJWWJ6VlhOZ2JjLTNxOXNMb2FtOEs4ZEI4OTlqTjBWMWd0Q19kNTd4YW9PYlJmOTJ3QU0tamNIY3d0dWdwVUJFWTlOc3kyNUFzVThHMzhFVHpWRVpmZm5INVJMbkJqQ0l5cDhINnZyX19PZWFHejNPOGttSjdRQzVkR1oxZUFfVTMzejk0MExQZlBrN2pjLVY?oc=5",
+          "data": "2026-12-26T14:56:00Z",
+          "fonte": "Folha de S.Paulo"
+        },
+        {
+          "texto": "Brincos usados por Kate Middleton no Natal foram inspirados em cachos de açaí do Brasil - Globo",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTVVhb2thNXpSWm1lWjNZWGNyN0piQlpZQkQzMHhnMFJWZXA4c2JqZUUwZVUwV3ctbkJ5S2MxTldSOEo1dnFtN0VyT01PemdaaTZLXzhaZU9OTlV2RDNOTkNLT3dXTUl2NU5SU3pnSTJmMENSczllR3NVYW9hMlB2VUN2NG9RQU5nWktGWFJ5MEttcUUtN29rSktRbGZ0UWhrNnBXZjB1Qy05M200cS0zMnZWWFJuQXRSaTFVQ2VRVHppbS1DRVQzTFlIOWN1LTl3ZG03dA?oc=5",
+          "data": "2026-12-26T14:04:19Z",
+          "fonte": "Globo"
+        },
+        {
+          "texto": "Luis Ricardo resgata conselhos secretos de Silvio Santos e vínculo sem contrato - Notícias da TV",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeHlMLU54cWl3QjFQSlJwNTBIdlYyS1I5YjdyMzNKcllFbWMxLXdZaXVvZG13cTNTWDF5UDBjUDBmcXpZQlh0QkJnT2I5enMxXzBFZ09XWlR2M2JTdGU1TUotbVlLM1JBWmJqZUVwanIycVR5MUFTS1l1SmxPYjBBdHI2azR5M2NDbDRhZEJUbUpYck5ib0x3YUNtYWI0VmVoeHAycjlXa1pVTFVOazdzcUVPd0R4eXFCbGpqRkZwOUs0ZUlicUpVVkIxWkRpZEZlS3fSAeABQVVfeXFMUFItdE5xdUNYekdURk9XamR2VUJEZmlWN00wMDFpd1RSWUxDaGlZZ1FNV09vVm1kTUJVSTVZblJOSWFsTDNCcmFtcG1ybnpuMTNiR3dMVWxHcDVZMWI4QnZUalI4a3N4TTZFODk1V04yTTNDWkF3S3hubDkxQzdFdThOWnpPckg0WlJtZGN6N0JhbWptNzhyQjFnUkZXa1B0QmNPZTltTm90VFNaVjJrdUJuaW1RVDh5Z1lHcWx4VTlYb3BLNkZ5dlB3SHg3OXBNS2ZydE03bUJNb1otLUc3Skk?oc=5",
+          "data": "2026-12-26T13:00:00Z",
+          "fonte": "Notícias da TV"
+        },
+        {
+          "texto": "Eslovênia Marques é barrada em aeroporto da Costa Rica com o novo namorado: 'Não sei onde vou passar o Réveillon' - Gshow",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdW5vb0FLandhTlRSX3ZRUkFTeThDa2lwN2puYUJGelIzV3FJbERQdWhKV3VWRGIwMzFhMXA2bDFaQW13THBfNkVyUnhaeE44bkpXQ3FBUHRDel93OVdYWU55YVFDYVRIN2FHbXlHdERRZS1NaHpKX1huQ1FGMVpCYXNBa3o2VmVZVzE5bDJacUhxRHlsZWZLUnVpczZ5ckg3cnNyOUIyV1hqRXJrZzRZa21vazA1SjkxMndOd0xOa2ZqbnZ2Z1UzalhscWR2dV8xOW9KYkY1SmgwT1BBTmJJRXgyWDZpbVFGTFIzOFl0NXByVmtJbER2UnpXekl3eWdZUERnQdIBkwJBVV95cUxPaFhQeVlfeGx1di1YZHZCb1lxanhKUUJ5Wk9rdEt5VFgyVnI3cml1Qjc3LXJTLWVEaW9CTVZTV0RLenpvSnhzbVhNZkwwSHRnVDRHb2tuZXNxNHhvMU9Mc1o2b0JPaW43R3ZFU2FDNHJfa0pHc0lINEo5bzdLN0NLeTVVVEloZjlSYmFiVnB6Smk0MDFpT183a0NFdWRSd3d4WjJ3RDQ0VlpXOU45SUZhMHFXeXlzMHRha01ob3E1Y3VjdVp0U25aRUtRc3BLRjlxRDRCSUh5bVJBQWZ5Um1kVmZKRVFfdWZBSndid3BMNy1LNW13Q25fRlg2dTdrM1ZVUGpxd1RFb3ZRMEY0ZUxSbGFkUQ?oc=5",
+          "data": "2026-12-26T12:49:13Z",
+          "fonte": "Gshow"
+        },
+        {
+          "texto": "Roupa Nova anuncia aposentadoria após 46 anos de carreira: \"Hora de descansar\" - CNN Brasil",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMUV2SVpWcFJBbF9PQlpSa0xrZFA5YzB2QzE0VHlkMVVqYnJtYWQ4VXFNaHlLX1FWSmZ2WkpCQ2NJdnFWOC1oaHJkN2twR3V5Q21hb0xkZ0ZYV29YLWx6ejBibWkzLVItczFmTUh5b2ZPTVNFb1FVOUpZMkVoSDRZeWkzRTF5Sjhwd3llU0xUVUNfY21FVVQ1cVpPNzVaVDI1ZHFVZFgtZEh4a3o0THNzcV9DZ0ZwNGc?oc=5",
+          "data": "2026-12-26T12:37:09Z",
+          "fonte": "CNN Brasil"
+        },
+        {
+          "texto": "Namorada do pai de Miley Cyrus celebra o Natal completamente nua. Veja a fotografia (que já gerou polémica) - MAGG",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOHlxcUtHZENYTDFVdktZaW1qdlNpbHdQalpleGNEaURMd0RFZ1hfQjV3bE9GM3Vfanh1MmN1WlZVbld4bmhlQlkxcmk4VExNc1piaW1VM241aVBFSEV3aUEyaGdFd1lYandGTk5FSXc4SExTeTVHWGIzSHpUQWFPd2RUZG9BeXNFXzdiWURyZlhwYkhpOEg3eWtXRW5DMS1sam1LMnF1MUEyVkxvZ3FvYWEzQVU5R0VMTHBuU1NzdUxJN0FMay1ielZUWU9kUGRfNjJYdEQtZ21lYWM5U19Gdw?oc=5",
+          "data": "2026-12-26T12:00:00Z",
+          "fonte": "MAGG"
+        },
+        {
+          "texto": "Quem era Walmir Lima, cantor e compositor baiano que morreu aos 95 anos - G1",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQV9mbWJLUVVPMEE0ZVFRS2JhMHFNSmU1LTRmRWVkWVYzN3pySFdrTFFpOXpldjFxUTQyNTVZeGNBc1FJblhyekFtNVBtUWY4VlI2M0t6YmVGQzJoMWJXa1N6R3VmNmxUWGgxb1J4NGQxc29pRWUwV2IzZjVTNXUxbNIBjwFBVV95cUxPb0E3eXhESUUyS3N1UTRWaTFsUDcyMmdnTDdXdE9NNTUtRzVkTTF2TXVWbDBQY1FqU240d29xejR0TFRzaExiSkU0R1pzTDVxUktDM2hhRUJpOFRjSjQ1MjF0ZkJSbXFJOHNMaG5vekFXck9wZmpLWVhYZDZFSkJUelo3eDhEdWRSSGhzOVlBYw?oc=5",
+          "data": "2026-12-26T11:07:14Z",
+          "fonte": "G1"
+        },
+        {
+          "texto": "Paul McCartney, Jão, Madonna e mais: os dez melhores discos de 2026 - VEJA",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN0h0MWxvbTBhQVc3bG9uWlN4dUt3X0JWZ1A4UXpHdTlyMl83Nk5DdkNJWUtvc0VGNGZwRS1QSVRIYk9rSzYyZFhaMlZrOGRBNFBtdFhfa1NCWnRUSjdrV2trNno1SkZPSFh3SFBTdjROSGtnU2t4LVJPQXlneko1NjE5M0JpOGtiMFpYcEZ0ZlF5d0pXX2dac2VDbWpBSmoz?oc=5",
+          "data": "2026-12-26T11:00:00Z",
+          "fonte": "VEJA"
+        },
+        {
+          "texto": "Nicolas Prattes assina contrato longo com a Globo e negocia novos projetos - Notícias da TV",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFlhRm5UZjM3dTFYeWdNZ1VQVWdKeEV5andwTzBaRDMzQjJ1d2FaNndLR2kzUHF5LS1KYk5BT01UdDQzN3Q0RG1lN0xpdGNUVnBfZWo5YUpBczBCNjNKQlJaUzNYU2ZtSnNCZjRLejlXSVRoZVp2ZDBSRmk1SVB0TlJSUlVsbDh5d0VvcXk1VGY3cXc4NXJSVGhKWnZJSkIxOW1ZWEgyT1c4VkUzbzl5ZDJqYk5mR1pES2dHOC1IUmVsZlhZbkVoRVgyb9IB2gFBVV95cUxPemk3U0ZMMGVaWDMxa1BZcFlTMDMtTGNRU0p5Mm9tak1kbXVqQXpBYUhub3pWbUVZUVZhZ1JHTnRLeTBjQkVWRDlEcDhfeEtUa1lZZnVUcXB5WVFKeGNSMG82R0VLWERfNWZfRUxSX09PTlloSlMzR2pPWV85UWUwTmhsUlBmY2t0S21MV0s5UUVQYkFZVlNmNnJjVjZWdklQNTA5dnhpVGw5Z1Zra09xZ25TekZ0dWJGcHJXTUlwTV9PSFFfejBDLWlDSlY0Qm42THM3OXc2X1Azdw?oc=5",
+          "data": "2026-12-26T10:24:00Z",
+          "fonte": "Notícias da TV"
         }
       ]
     }
